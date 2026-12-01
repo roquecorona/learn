@@ -1848,9 +1848,10 @@ function shCmd(T, args, stdin) {
   /* a path that starts with / where the same path without it exists from here: the usual mix-up of absolute and relative */
   rest.filter(a => a.length > 1 && a.startsWith('/') && !G(a) && G(a.slice(1))).forEach(a => tip(`\`${a}\` starts with \`/\`, so it starts at the root, where there is no \`${a.slice(1).split('/')[0]}\`. Without the \`/\` it starts where you are: \`${a.slice(1)}\`.`));
   const opnd = rest.filter(a => !a.startsWith('-')), srcs0 = ['cp', 'mv'].includes(cmd) ? opnd.slice(0, -1) : opnd;   /* the target of cp and mv is new: never "not there" */
-  srcs0.filter(a => /\.[A-Za-z0-9]+$/.test(a) && !G(a) && !(a.startsWith('/') && G(a.slice(1)))).forEach(a => {
-    const base = a.split('/').pop(), hits = Object.keys(shFlat(T.fs)).filter(q => q.startsWith(SHHOME + '/') && q.split('/').pop() === base);
-    if (hits.length && ['cp', 'mv', 'cat', 'rm', 'head', 'tail', 'wc'].includes(cmd)) tip(`There is no \`${a}\` from here. A file named \`${base}\` is at \`${shTilde(hits[0])}\`${hits.length > 1 ? ' (and elsewhere)' : ''}.`); });
+  srcs0.filter(a => !G(a) && !(a.startsWith('/') && G(a.slice(1)))).forEach(a => {
+    const base = a.split('/').pop(), hits = Object.keys(shFlat(T.fs)).filter(q => q.startsWith(SHHOME + '/') && q.split('/').pop() === base), was = (T.moved || {})[shPath(P(a))];
+    if (was && shGet(T.fs, shParts(was, '/')) && ['cp', 'mv', 'cat', 'rm', 'head', 'tail', 'wc'].includes(cmd)) { tip(`An earlier command moved \`${a}\` to \`${shTilde(was)}\`. Use that path.`); return; }
+    if (hits.length && /\.[A-Za-z0-9]+$/.test(a) && ['cp', 'mv', 'cat', 'rm', 'head', 'tail', 'wc'].includes(cmd)) tip(`There is no \`${a}\` from here. A file named \`${base}\` is at \`${shTilde(hits[0])}\`${hits.length > 1 ? ' (and elsewhere)' : ''}.`); });
   switch (cmd) {
     case 'pwd': return ok(T.cwd + '\n');
     case 'whoami': return ok(SHUSER + '\n');
@@ -2040,7 +2041,7 @@ function shRefresh(sc, T, keepFocus) {
 }
 function shSave(sc, T) {
   const all = T.ticks.length === sc.tasks.length, old = B('term/' + sc.id);
-  const o = {fs: T.fs, cwd: T.cwd, prev: T.prev, log: T.log.slice(-60), hist: T.hist.slice(-100), ticks: T.ticks, hl: T.hl || {}, help: !!T.help};
+  const o = {fs: T.fs, moved: T.moved || {}, cwd: T.cwd, prev: T.prev, log: T.log.slice(-60), hist: T.hist.slice(-100), ticks: T.ticks, hl: T.hl || {}, help: !!T.help};
   if (all && old.s !== 'done' && old.s !== 'help') { o.s = T.help ? 'help' : 'done'; stepLog(sc.id, !T.help, {resp: 'practice terminal'}); }
   else if (!all && old.s === 'skip') o.s = 'skip';
   setB('term/' + sc.id, o);
@@ -2055,7 +2056,7 @@ function shChanges(a, b, fs0, fs1) {
   const nm = (p, fs) => shTilde(p) + (shGet(fs, p.split('/').filter(Boolean)).t === 'd' ? '/' : '');
   const out = [], used = new Set();
   gone.forEach(g => { const s = sig(fs0, g), m = made.find(x => !used.has(x) && sig(fs1, x) === s);
-    if (m) { used.add(m); const same = g.slice(0, g.lastIndexOf('/')) === m.slice(0, m.lastIndexOf('/')); out.push(same ? `Renamed ${nm(g, fs0)} → ${nm(m, fs1).split('/').filter(Boolean).pop()}${nm(m, fs1).endsWith('/') ? '/' : ''}` : `Moved ${nm(g, fs0)} → ${nm(m, fs1)}`); } else out.push(`Removed ${nm(g, fs0)}${shGet(fs0, g.split('/').filter(Boolean)).t === 'd' ? ' and everything in it' : ''}`); });
+    if (m) { used.add(m); if (shChanges.moves) shChanges.moves.push([g, m]); const same = g.slice(0, g.lastIndexOf('/')) === m.slice(0, m.lastIndexOf('/')); out.push(same ? `Renamed ${nm(g, fs0)} → ${nm(m, fs1).split('/').filter(Boolean).pop()}${nm(m, fs1).endsWith('/') ? '/' : ''}` : `Moved ${nm(g, fs0)} → ${nm(m, fs1)}`); } else out.push(`Removed ${nm(g, fs0)}${shGet(fs0, g.split('/').filter(Boolean)).t === 'd' ? ' and everything in it' : ''}`); });
   made.filter(x => !used.has(x)).forEach(m => { const s = sig(fs1, m), src = Object.keys(b).find(x => x !== m && !made.includes(x) && sig(fs1, x) === s);
     const nd = shGet(fs1, m.split('/').filter(Boolean)), kids = nd.t === 'd' ? Object.keys(nd.c).sort().map(k => k + (nd.c[k].t === 'd' ? '/' : '')) : [];
     out.push(`Made ${nm(m, fs1)}${src ? ` (a copy of ${nm(src, fs1)})` : nd.t === 'd' ? (kids.length ? `, with ${kids.slice(0, 4).join(' and ')}${kids.length > 4 ? ' and more' : ''} inside` : ' (a folder)') : ''}`); });
@@ -2067,7 +2068,8 @@ function shExec(sc, line) {
   if (line.trim()) T.hist.push(line);
   const fs0 = shClone(T.fs), before = shFlat(T.fs); T.tips = [];
   const res = line.trim() ? shRun(T, line) : {o: '', e: false, ok: true};
-  const notes = shChanges(before, shFlat(T.fs), fs0, T.fs), tips = [...new Set(T.tips)]; delete T.tips;
+  shChanges.moves = []; const notes = shChanges(before, shFlat(T.fs), fs0, T.fs), tips = [...new Set(T.tips)]; delete T.tips;
+  T.moved = T.moved || {}; shChanges.moves.forEach(([a, b]) => { Object.keys(T.moved).forEach(k => { if (T.moved[k] === a) T.moved[k] = b; }); T.moved[a] = b; }); shChanges.moves = null;
   if (!T.cleared) T.log.push({p, c: line, o: res.o, e: res.e, n: notes, t: tips});
   T.newTicks = []; sc.tasks.forEach((tk, i) => { if (!T.ticks.includes(i) && shTaskTrue(T, tk, line, res)) { T.ticks.push(i); T.newTicks.push(i); } });
   T.ticks.sort((a, b) => a - b); shSave(sc, T); return T;
@@ -2115,7 +2117,7 @@ document.addEventListener('click', e => {
   const a = e.target.closest && e.target.closest('[data-act=shhint],[data-act=shreset]'); if (!a) return; e.preventDefault();
   const sc = shScreen(a); if (!sc) return; const T = shState(sc);
   if (a.dataset.act === 'shhint') { const cur = sc.tasks.findIndex((_, i) => !T.ticks.includes(i)); if (cur < 0) return; T.hl = T.hl || {}; T.hl[cur] = Math.min(2, (T.hl[cur] || 0) + 1); if (T.hl[cur] === 2) T.help = true; shSave(sc, T); shRefresh(sc, T); }
-  else { const F = shFresh(sc); T.fs = F.fs; T.cwd = F.cwd; T.prev = F.prev; T.log = [{p: '', c: '', o: '(Started over: the files are back as they were. Tick marks start again too.)\n'}]; T.ticks = []; T.hl = {}; shSave(sc, T); shRefresh(sc, T); }
+  else { const F = shFresh(sc); T.fs = F.fs; T.moved = {}; T.cwd = F.cwd; T.prev = F.prev; T.log = [{p: '', c: '', o: '(Started over: the files are back as they were. Tick marks start again too.)\n'}]; T.ticks = []; T.hl = {}; shSave(sc, T); shRefresh(sc, T); }
 });
 
 /* ---------- "Do it for real": the same thing in his Codespace; he pastes what it printed ---------- */
