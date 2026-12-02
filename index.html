@@ -1254,7 +1254,9 @@ h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:0}
 "use strict";
 /* engine2/core.js: engine/core.js from v1, with its own storage key and storage that never throws.
    ===================== core: data, state, log, memory, checking, Python ===================== */
-const STORE = 'ls-next-v2', SCHEMA = 1;
+/* ?demo in the address: a separate practice copy (its own storage, never signed in or synced), for someone else to click through without touching the learner's progress */
+const DEMO = /[?&]demo(=[^&#]*)?(&|#|$)/.test(location.search);
+const STORE = DEMO ? 'ls-next-v2-demo' : 'ls-next-v2', SCHEMA = 1;
 let STORAGE_OK = true;   // false when the browser blocks localStorage: state lives in memory only
 const DATA = JSON.parse(document.getElementById('packdata').textContent);
 let PLAN = DATA.plan; const LEG = DATA.legacy;
@@ -4426,7 +4428,7 @@ function topBar(inLesson) {
     <span class="sp"></span>
     ${inLesson ? `<button class="tl" id="contentsBtn" aria-expanded="false" aria-controls="contents">Contents</button>` : ''}
   </nav></header>
-  ${STORAGE_OK ? '' : '<p class="notice">Progress isn\'t being saved here; use Export in Settings.</p>'}`;
+  ${DEMO ? '<p class="notice">Demo copy: answers here are kept apart from your real progress.</p>' : ''}${STORAGE_OK ? '' : '<p class="notice">Progress isn\'t being saved here; use Export in Settings.</p>'}`;
 }
 function shell(inner, inLesson) {
   $('#app').innerHTML = topBar(inLesson) + `<main id="main">${inner}</main><div id="pop" class="pop" hidden></div>
@@ -5400,7 +5402,7 @@ function lessonBar(sc) {
   return `<header class="top lbar"><nav class="top-in"><a class="tl bk" href="#today" aria-label="Leave the lesson and go to Home">Home</a>
     <div class="lprog" role="progressbar" aria-label="Place in the lesson" aria-valuemin="0" aria-valuemax="${sc ? sc.seq.screens.length : SCR.length}" aria-valuenow="${sc ? sc.i + 1 : 0}"><i style="width:${sc ? (100 * (sc.i + 1) / sc.seq.screens.length).toFixed(1) : 0}%"></i></div>
     ${!sc || sc.seq.code ? '<a class="tl" href="#program" id="programBtn">Program</a>' : ''}${!sc || sc.seq.kind === 'lesson' || (sc.seq.kind === 'round' && sc.k === 'bench') ? '<button class="tl" id="contentsBtn" aria-expanded="false" aria-controls="contents">Contents</button>' : ''}</nav></header>
-  ${STORAGE_OK ? '' : '<p class="notice">Progress isn\'t being saved here; use Export in Settings.</p>'}`;
+  ${DEMO ? '<p class="notice">Demo copy: answers here are kept apart from your real progress.</p>' : ''}${STORAGE_OK ? '' : '<p class="notice">Progress isn\'t being saved here; use Export in Settings.</p>'}`;
 }
 function setProgress() {}
 /* Contents: every screen of the lesson, under its step. Steps (and parts) are folded except the one he is in; each entry says its state. */
@@ -7017,7 +7019,7 @@ function v5Scenes(id) {
 const FB = {apiKey: 'AIzaSyA3SJW8N21Jm7XDjHHUIG9bBy3EsHxy9UU', authDomain: 'learn-d31a0.firebaseapp.com', projectId: 'learn-d31a0', appId: '1:872514979098:web:351da64b3698632155d8a3'};
 const CLOUD = (() => {
   const host = location.hostname, local = host === 'localhost' || host === '127.0.0.1';
-  const on = /(^|\.)github\.io$/.test(host) || (local && (window.__CLOUD_TEST === 'mock' || /[?&]cloud=mock(&|#|$)/.test(location.search)));
+  const on = !DEMO && /(^|\.)github\.io$/.test(host) || (local && (window.__CLOUD_TEST === 'mock' || /[?&]cloud=mock(&|#|$)/.test(location.search)));
   const C = {on, user: null, limit: 700000, fail: null, savedAt: 0, starting: false, base: undefined, rev: 0, needPush: false, seen: -1};
   if (!on) return C;
 
