@@ -6345,11 +6345,18 @@ function pathListHTML() {
     if (!groups.length) return '';
     const core = stageCore(s), n = core.filter(e => d[e.id]).length;
     const terms = groups.filter(g => gKind(g[0]) === 'term'), reads = groups.filter(g => gKind(g[0]) === 'read'), gate = groups.filter(g => gKind(g[0]) === 'gate'), opt = groups.filter(g => gKind(g[0]) === 'opt');
-    const nr = reads.reduce((a, g) => a + g[1].length, 0);
-    const readHTML = nr ? `<details class="popt pread"${lane === 'read' ? ' open' : ''}><summary>Reading <span class="pgn">${nr}</span></summary><p class="pby">Books and papers for this stage, each under the term to finish it in.</p>${reads.map(groupHTML).join('')}</details>` : '';
+    /* Dec 19: each reading list sits inside its own term, after that term's steps (Roque: "Winter break seems to be organized under spring 2027").
+       A list whose term has no steps of its own (a reading-only year) keeps its own heading. */
+    const tName = n => n.replace(/ · finish by .*$/, '').replace(/\s*reading\b.*$/i, '').trim(), allTerms = s[3].filter(g => gKind(g[0]) === 'term');
+    const own = r => allTerms.find(t => tName(t[0]) === tName(r[0]));
+    const readIn = t => reads.filter(r => own(r) && own(r)[0] === t[0]).map(r => { const lab = r[0].replace(/ · finish by .*$/, '').slice(tName(r[0]).length).trim();
+      return subHead(lab.charAt(0).toUpperCase() + lab.slice(1), r[1].length) + plistOf(r[1]).split(' <span class="prank">Second</span>').join(''); }).join('');
+    const termsHTML = allTerms.map(t => { const tg = terms.find(x => x[0] === t[0]), rd = readIn(t); if (!tg && !rd) return '';
+      return tg ? groupHTML(tg) + rd : groupHTML([t[0], []]).replace(/<p class="pby">(.*?)0 steps<\/p>/, '<p class="pby">$1reading</p>') + rd; }).join('');
+    const loose = reads.filter(r => !own(r)), readHTML = loose.map(groupHTML).join('');
     return `<details class="pstage" id="pst-${i}" data-i="${i}"${PATHOPEN[i] || lane !== 'all' && i === cur ? ' open' : ''}><summary><span class="pn">${n === core.length ? '✓' : i + 1}</span><span class="ps"><small class="pwhen">${esc(s[1])}${i === cur ? ' · you are here' : ''}</small><b>${esc(s[0])}</b></span><span class="pc" data-count="${i}">${n} of ${core.length}</span></summary>
       <p class="pgoal">${esc(s[2])}</p><div class="pgbar">${pbar(stageShare(core), core.length)}</div>
-      <div class="prail">${terms.map(groupHTML).join('')}${readHTML}${gate.map(groupHTML).join('')}${opt.map(groupHTML).join('')}</div></details>`; }).join('');
+      <div class="prail">${termsHTML}${readHTML}${gate.map(groupHTML).join('')}${opt.map(groupHTML).join('')}</div></details>`; }).join('');
   const ref = lane === 'all' ? PATH.reduce((a, s) => a.concat(s[3].filter(g => REFG(g[0]))), []) : [];
   const nref = ref.reduce((a, g) => a + g[1].length, 0);
   return out + (nref ? `<details class="popt pref" id="pref"><summary>Reference shelf and fallback <span class="pgn">${nref}</span></summary><p class="pby">Not part of the count. Textbooks to open when a project needs them, and the governance path to take if research roles do not come right away.</p>${ref.map(g => subHead(g[0].replace(/:.*$/, ''), g[1].length) + `<p class="pby">${esc(g[0].includes(':') ? g[0].replace(/^[^:]*: ?/, '').replace(/^./, c => c.toUpperCase()) + '.' : '')}</p>` + plistOf(g[1])).join('')}</details>` : '');
