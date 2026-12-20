@@ -6171,6 +6171,8 @@ const pathDone = () => (ST.v2.path = ST.v2.path || {});
 const pOpt = g => g === 'Optional' || g.startsWith('Expert shelf') || g.startsWith('Fallback');
 /* Dec 19: one step can be optional inside a counted list (e.o: the off-the-clock books in the reading lists). It shows an "Optional" tag and is never counted. */
 const eOpt = (g, e) => pOpt(g) || !!e.o;
+/* Dec 19: the "Done when" milestone of a stage said the same thing as the stage's finish line, as one more box to tick. It is no longer shown or counted: a stage is done when its steps are. */
+const pGate = g => g === 'Done when';
 /* ---------- checklists: an entry of the path can have parts (weeks, each with lectures and problems) that he ticks off.
    A part's tick lives beside the entries' ticks (ST.v2.path, key entry-id.part-id), so it is saved and synced the same way.
    The entry itself counts as done when every part is ticked. Any entry can get parts: pages/path-parts.json. ---------- */
@@ -6230,7 +6232,7 @@ function gmlCount() { gmlSeed(); const chs = BOOK.chapters.map(c => c.n), done =
 function gmlSaid(g) { return `${g.n} of ${g.a} chapters done` + (g.cur != null ? ` · now on Chapter ${g.cur}` + (g.cl && g.cl.a ? ` (${g.cl.n} of ${g.cl.a} lessons)` : '') : ''); }
 function gmlSync() { const d = pathDone(), g = gmlCount(); if (g.n === g.a) d[GML] = d[GML] || today(); else delete d[GML]; }
 function pathStage() { /* the stage he is in: the first one whose core entries are not all ticked */
-  const d = pathDone(); for (let i = 0; i < PATH.length; i++) if (PATH[i][3].some(g => !pOpt(g[0]) && g[1].some(e => !e.o && !d[e.id]))) return i; return 0; }
+  const d = pathDone(); for (let i = 0; i < PATH.length; i++) if (PATH[i][3].some(g => !pOpt(g[0]) && !pGate(g[0]) && g[1].some(e => !e.o && !d[e.id]))) return i; return 0; }
 const PCHIP = {Career: 'Career', Gate: 'Milestone', Course: 'FIU', Learn: 'Learn', Book: 'Book', Paper: 'Paper', Build: 'Build', Program: 'Program', Cert: 'Certificate'};
 function pathRow(e) {
   const d = pathDone(), here = e.parts ? '#course/' + e.id : INAPP[e.id], c = e.parts ? partCount(e) : null, g = e.id === GML ? gmlCount() : null, auto = c || g;
@@ -6291,7 +6293,7 @@ function groupHTML(g) {
 let PATHQ = '';
 function searchHTML() {
   const q = PATHQ.trim(), ws = q.toLowerCase().split(/\s+/), hit = [];
-  PATH.forEach((s, i) => s[3].forEach(g => g[1].forEach(e => { const t = e.t.toLowerCase(), all = t + ' ' + (e.d || '').toLowerCase() + ' ' + (PKIND[e.k] || e.k).toLowerCase() + ' ' + partsOf(e).map(it => it.t).join(' ').toLowerCase();
+  PATH.forEach((s, i) => s[3].forEach(g => pGate(g[0]) || g[1].forEach(e => { const t = e.t.toLowerCase(), all = t + ' ' + (e.d || '').toLowerCase() + ' ' + (PKIND[e.k] || e.k).toLowerCase() + ' ' + partsOf(e).map(it => it.t).join(' ').toLowerCase();
     if (ws.every(w => all.includes(w))) hit.push({e, i, top: ws.every(w => t.includes(w)) ? 0 : 1}); })));
   if (!hit.length) return `<p class="pby" id="pqn" role="status">No step matches “${esc(q)}”. Try one word, or part of a name.</p>`;
   const shown = hit.slice().sort((a, b) => a.top - b.top || a.i - b.i).slice(0, 60);
@@ -6330,13 +6332,13 @@ function screenLog() {
 const OPTID = {}; PATH.forEach(s => s[3].forEach(g => g[1].forEach(e => { if (eOpt(g[0], e)) OPTID[e.id] = 1; })));
 const REFG = g => g.startsWith('Expert shelf') || g.startsWith('Fallback');
 function laneOf(g, e) { const k = gKind(g); return k === 'read' ? 'read' : k === 'opt' ? 'opt' : k === 'gate' ? 'build' : isFC(e) ? 'fiu' : 'build'; }
-const stageCore = s => s[3].filter(g => !pOpt(g[0])).reduce((a, g) => a.concat(g[1].filter(e => !e.o)), []);
+const stageCore = s => s[3].filter(g => !pOpt(g[0]) && !pGate(g[0])).reduce((a, g) => a.concat(g[1].filter(e => !e.o)), []);
 function pathListHTML() {
   if (PATHQ.trim()) return searchHTML();
   const lane = PATHF, d = pathDone(), cur = pathStage(), keep = g => e => lane === 'all' || laneOf(g, e) === lane;
   if (PATHOPEN == null) PATHOPEN = {[cur]: true};
   const out = PATH.map((s, i) => {
-    const groups = s[3].filter(g => !REFG(g[0])).map(g => [g[0], g[1].filter(keep(g[0]))]).filter(g => g[1].length);
+    const groups = s[3].filter(g => !REFG(g[0]) && !pGate(g[0])).map(g => [g[0], g[1].filter(keep(g[0]))]).filter(g => g[1].length);
     if (!groups.length) return '';
     const core = stageCore(s), n = core.filter(e => d[e.id]).length;
     const terms = groups.filter(g => gKind(g[0]) === 'term'), reads = groups.filter(g => gKind(g[0]) === 'read'), gate = groups.filter(g => gKind(g[0]) === 'gate'), opt = groups.filter(g => gKind(g[0]) === 'opt');
@@ -6350,7 +6352,7 @@ function pathListHTML() {
   return out + (nref ? `<details class="popt pref" id="pref"><summary>Reference shelf and fallback <span class="pgn">${nref}</span></summary><p class="pby">Not part of the count. Textbooks to open when a project needs them, and the governance path to take if research roles do not come right away.</p>${ref.map(g => subHead(g[0].replace(/:.*$/, ''), g[1].length) + `<p class="pby">${esc(g[0].includes(':') ? g[0].replace(/^[^:]*: ?/, '').replace(/^./, c => c.toUpperCase()) + '.' : '')}</p>` + plistOf(g[1])).join('')}</details>` : '');
 }
 /* the count is of core steps (everything but the optional groups), as in the path's own page; the bar also moves for a step that is partly done */
-function pathTotals() { const d = pathDone(); let n = 0, a = 0, cn = 0, ca = 0, share = 0; PATH.forEach(s => s[3].forEach(g => g[1].forEach(e => { a++; if (d[e.id]) n++; if (!eOpt(g[0], e)) { ca++; if (d[e.id]) cn++; share += entryShare(e); } }))); return {n, a, cn, ca, share}; }
+function pathTotals() { const d = pathDone(); let n = 0, a = 0, cn = 0, ca = 0, share = 0; PATH.forEach(s => s[3].forEach(g => pGate(g[0]) || g[1].forEach(e => { a++; if (d[e.id]) n++; if (!eOpt(g[0], e)) { ca++; if (d[e.id]) cn++; share += entryShare(e); } }))); return {n, a, cn, ca, share}; }
 const totalSaid = t => `${t.cn} of ${t.ca} core steps done`;
 /* In progress: one card for each course he is in, and only one. A card says where he is (chapter and lesson, or week and part), shows the course's bar,
    and has one button that goes on from there. For the lessons built here, anything else that is open (a review that is due, a recall round, skipped things)
