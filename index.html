@@ -6923,8 +6923,10 @@ function ensureDyn() {
       intro: 'One line of your ' + itemLesson(c.item) + ' program, from its sentence. Hints open one at a time if you want them.'};
     const src = varsOf(c.item)[c.v || 0] || varsOf(c.item).find(x => x.k !== 'line'), qid = id + 'q';
     QX[qid] = Object.assign({}, src, {id: qid, k: src.k || src.fmt, rv: c.item, rvv: c.v || 0, sid: r.sid, labels: src.labels || ['your answer'], sign: (src.k || src.fmt) === 'value', answer: (src.k || src.fmt) === 'value' && !Array.isArray(src.answer) ? [src.answer] : src.answer});
-    const pk = it.pic || (ILABEL[c.item] || [])[2], kq = src.k || src.fmt;
-    const pic = it.part ? (kq === 'code' || kq === 'order' ? null : withCtx(it.plan || 'l9', () => PLAN.cmppic[it.part])) : src.nopic ? null : it.plan ? PLANBY[it.plan].pics[pk] : PLAN.galpics[pk];
+    /* Dec 21: no lesson picture on a review question (Roque: "do these diagrams have nothing to do with the questions"). The lesson's picture
+       has the lesson's numbers, not the version asked, and a picture with the right numbers would give the answer away before he answers.
+       A version that was written with its own picture (src.pic) still shows it, inside the question. */
+    const pic = null;
     return {id, k: 'q', ctx: it.plan && CTXS[it.plan] ? it.plan : 'l9', q: qid, title: src.title || rvTitle(c.item, src), lead: src.lead, pic, kick: kk, thenName: (it.what === 'formula' || (src.k || src.fmt) === 'value' ? 'a number from ' : 'a question from ') + itemLesson(c.item)}; });
   screens.push({id: 'rv' + r.sid + '-end', k: 'rvend', kick: from, title: 'How it went', render: rvEndHTML, thenName: 'how it went'});
   addSeq({id: 'rv', kind: 'review', code: false, lesson: null, back: '#today', done: '#today', name: from, screens,
