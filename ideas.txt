@@ -1,0 +1,267 @@
+Idea ids by lesson. WHERE for a lesson is the code in brackets.
+
+[c51] Chapter 5 · Lesson 1 · Classification: happy or sad
+  gml.c5s.class = classification
+  gml.c5l1.label = features and label
+  gml.c5l1.rows = a list of rows
+  gml.c5l1.line = a line between two groups
+
+[c52] Chapter 5 · Lesson 2 · The perceptron classifier
+  gml.c5l2.p1 = None
+  gml.c5l2.p2 = None
+  gml.c5l2.p3 = None
+  gml.c5l2.p4 = None
+  gml.c5l2.p5 = None
+  gml.c5s.score = the score
+  gml.c5s.bias = the bias
+  gml.c5s.step = the step function
+  gml.c5s.rule = from score to prediction
+  gml.c5l2.ifelse = if, else and >=
+
+[c53] Chapter 5 · Lesson 3 · The boundary line
+  gml.c5l3.boundary = the boundary
+  gml.c5l3.bias = the bias slides the line
+  gml.c5l3.weights = what a weight says
+
+[c54] Chapter 5 · Lesson 4 · The perceptron error
+  gml.c5l4.p1 = None
+  gml.c5l4.p2 = None
+  gml.c5l4.p3 = None
+  gml.c5l4.p4 = None
+  gml.c5l4.p5 = None
+  gml.c5l4.p6 = None
+  gml.c5l4.error = the perceptron error
+  gml.c5l4.mean = the mean perceptron error
+  gml.c5l4.why = why not count mistakes
+  gml.c5l4.eqeq = == is not =
+
+[c55] Chapter 5 · Lesson 5 · The perceptron trick
+  gml.c5l5.p1 = None
+  gml.c5l5.p2 = None
+  gml.c5l5.p3 = None
+  gml.c5l5.p4 = None
+  gml.c5l5.cases = label − prediction
+  gml.c5l5.step = one step of the trick
+  gml.c5l5.eta = the learning rate η
+
+[c56] Chapter 5 · Lesson 6 · The perceptron algorithm
+  gml.c5l6.p1 = None
+  gml.c5l6.p2 = None
+  gml.c5l6.p3 = None
+  gml.c5l6.p4 = None
+  gml.c5l6.p5 = None
+  gml.c5l6.epoch = one epoch
+  gml.c5l6.flat = reading the error curve
+  gml.c5l6.separable = linearly separable
+
+[ms1] Missing Semester · Lesson 1 · The shell and the file system
+  ms.sh.kernel = the kernel
+  ms.sh.layers = terminal and shell
+  ms.sh.loop = what the shell does with a line
+  ms.sh.expand = globs and quotes
+  ms.sh.path = PATH
+  ms.sh.status = exit status
+  ms.sh.paths = paths and the working directory
+  ms.sh.lsl = reading ls -l
+  ms.sh.cpmvrm = cp, mv, rm
+  ms.sh.links = symbolic links
+  ms.sh.help = help and control keys
+
+[ms2] Missing Semester · Lesson 2 · Processes, streams and pipes
+  ms.io.fd = the three streams
+  ms.io.redir = redirection
+  ms.io.order = output and errors together
+  ms.io.trunc = cmd f > f empties f
+  ms.io.pipe = pipes
+  ms.io.sort = sort keys and number order
+  ms.io.uniq = uniq and the frequency table
+  ms.io.grep = grep and regular expressions
+  ms.io.find = find
+  ms.io.subst = command substitution and xargs
+
+[ms3] Missing Semester · Lesson 3 · Variables, permissions and scripts
+  ms.sh3.env = variables and export
+  ms.sh3.quote = quoting
+  ms.sh3.perm = permissions
+  ms.sh3.script = scripts
+  ms.sh3.test = conditions and loops
+  ms.sh3.strict = set -euo pipefail
+
+[ms4] Missing Semester · Lesson 4 · Working on another machine
+  ms.sh4.proc = processes, PIDs and parents
+  ms.sh4.sig = signals and kill
+  ms.sh4.jobs = job control
+  ms.sh4.ssh = SSH and host keys
+  ms.sh4.keys = key login, config and scp
+  ms.sh4.tmux = SIGHUP, nohup and tmux
+  ms.sh4.gpu = GPUs and shell settings
+
+[ms5] Missing Semester · Lesson 5 · Your editor and Python environments
+  ms.sh5.lsp = the editor and the language server
+  ms.sh5.modes = Vim's modes and the survival kit
+  ms.sh5.motions = Vim motions
+  ms.sh5.grammar = operators and text objects
+  ms.sh5.search = search and substitute in Vim
+  ms.sh5.which = which Python, and PEP 668
+  ms.sh5.venv = virtual environments and activate
+  ms.sh5.pip = pip, pins and requirements.txt
+
+[ela1] Essence of Linear Algebra · Lesson 1 · Vectors: arrows and lists of numbers
+  ela.vec.read = reading a vector’s coordinates
+  ela.vec.add = adding vectors
+  ela.vec.scale = scaling a vector
+  ela.vec.combine = scaling, then adding
+  ela.vec.numpy = vectors in NumPy
+
+[ela2] Essence of Linear Algebra · Lesson 2 · Linear combinations, span and basis vectors
+  ela.lc.basis = î, ĵ and coordinates
+  ela.lc.combine = linear combinations
+  ela.lc.span = span
+  ela.lc.dep = linear dependence and bases
+  ela.lc.numpy = linear combinations in NumPy
+
+[ela3] Essence of Linear Algebra · Lesson 3 · Linear transformations and matrices
+  ela.lt.linear = what makes a transformation linear
+  ela.lt.follow = where a vector lands
+  ela.lt.matrix = a matrix and its columns
+  ela.lt.named = a turn, a shear, a squish
+  ela.lt.numpy = a matrix times a vector in NumPy
+
+[ela4] Essence of Linear Algebra · Lesson 4 · Matrix multiplication as composition
+  ela.mm.compose = two transformations in a row
+  ela.mm.product = multiplying two matrices
+  ela.mm.order = the order of a product
+  ela.mm.numpy = a product of matrices in NumPy
+
+[ela5] Essence of Linear Algebra · Lesson 5 · Three-dimensional linear transformations
+  ela.3d.matrix = the matrix of a transformation of space
+  ela.3d.mv = a 3-by-3 matrix times a vector
+  ela.3d.compose = two transformations of space in a row
+  ela.3d.numpy = a 3-by-3 matrix in NumPy
+
+[ela6] Essence of Linear Algebra · Lesson 6 · The determinant
+  ela.det.meaning = what the determinant measures
+  ela.det.sign = a determinant of 0, and a negative one
+  ela.det.compute = computing a 2-by-2 determinant
+  ela.det.numpy = the determinant in NumPy
+
+[ela7] Essence of Linear Algebra · Lesson 7 · Inverse matrices, column space and null space
+  ela.inv.system = a system of equations as a matrix equation
+  ela.inv.inverse = inverse matrices
+  ela.inv.rank = column space, rank and null space
+  ela.inv.numpy = solving and rank in NumPy
+
+[ela8] Essence of Linear Algebra · Lesson 8 · Nonsquare matrices: transformations between dimensions
+  ela.ns.shape = the shape of a matrix
+  ela.ns.mv = a nonsquare matrix times a vector
+  ela.ns.numpy = shapes in NumPy
+
+[ela9] Essence of Linear Algebra · Lesson 9 · Dot products and duality
+  ela.dot.compute = computing a dot product
+  ela.dot.meaning = what a dot product tells you
+  ela.dot.dual = a vector as a transformation
+  ela.dot.numpy = the dot product in NumPy
+
+[ela10] Essence of Linear Algebra · Lesson 10 · Cross products
+  ela.cross.area = the cross product in the plane
+  ela.cross.vector = the cross product in space
+  ela.cross.numpy = the cross product in NumPy
+
+[ela11] Essence of Linear Algebra · Lesson 11 · Cross products in the light of linear transformations
+  ela.dual3.volume = the volume of a box
+  ela.dual3.why = why the cross product works
+  ela.dual3.numpy = volumes in NumPy
+
+[ela12] Essence of Linear Algebra · Lesson 12 · Cramer’s rule, explained geometrically
+  ela.cramer.solve = solving with Cramer’s rule
+  ela.cramer.area = a coordinate as an area
+  ela.cramer.why = why Cramer’s rule works
+  ela.cramer.numpy = replacing a column in NumPy
+
+[ela13] Essence of Linear Algebra · Lesson 13 · Change of basis
+  ela.basis.toours = their numbers into ours
+  ela.basis.tohers = our numbers into theirs
+  ela.basis.inverse = the inverse of a 2-by-2 matrix
+  ela.basis.trans = a transformation in another basis
+  ela.basis.numpy = changing basis in NumPy
+
+[ela14] Essence of Linear Algebra · Lesson 14 · Eigenvectors and eigenvalues
+  ela.eig.meaning = what an eigenvector is
+  ela.eig.find = finding eigenvalues and eigenvectors
+  ela.eig.special = matrices with few or no eigenvectors
+  ela.eig.diag = an eigenbasis
+  ela.eig.numpy = eigenvalues in NumPy
+
+[ela15] Essence of Linear Algebra · Lesson 15 · A quick trick for computing eigenvalues
+  ela.quick.find = eigenvalues from the mean and the determinant
+  ela.quick.two = two numbers from their mean and product
+  ela.quick.facts = the trace and the determinant
+  ela.quick.sort = two, one or no eigenvalues
+  ela.quick.numpy = the trick in NumPy
+
+[ela16] Essence of Linear Algebra · Lesson 16 · Abstract vector spaces
+  ela.abs.deriv = the derivative as a matrix
+  ela.abs.poly = a polynomial as coordinates
+  ela.abs.fun = adding and scaling functions
+  ela.abs.linear = is it linear?
+  ela.abs.space = vector spaces
+  ela.abs.numpy = polynomials in NumPy
+
+[ela17] Essence of Linear Algebra · Lesson 17 · The big picture
+  ela.big.choose = which idea a problem needs
+  ela.big.names = one fact, six ways to say it
+  ela.big.lost = what comes out and what is lost
+  ela.big.basis = working along the eigenvectors
+
+[rd1] Reading check · Cargo Cult Science
+  rd.cc.cargo = Cargo cult science: the form without the substance
+  rd.cc.backwards = Leaning over backwards: report what could make you wrong
+  rd.cc.public = Honesty with the public: publish whichever way it comes out
+  rd.cc.repeat = Repeat the experiment first, and keep the controls that matter
+
+[rd2] I, Robot · Part 1 of 3 · Robbie, Runaround, Reason
+  rd.ir1.laws = The Three Laws, and how they are ranked
+  rd.ir1.robbie = Robbie: the First Law and people’s fear of robots
+  rd.ir1.runaround = Runaround: two pulls in balance
+  rd.ir1.reason = Reason: correct behaviour from a wrong belief
+
+[rd3] I, Robot · Part 2 of 3 · Catch That Rabbit, Liar!, Little Lost Robot
+  rd.ir2.rabbit = Catch That Rabbit: a fault that only shows when no one is watching
+  rd.ir2.liar = Liar!: when “harm” includes hurt feelings
+  rd.ir2.lost = Little Lost Robot: a weakened First Law, and finding the one robot
+
+[rd4] I, Robot · Part 3 of 3 · Escape!, Evidence, The Evitable Conflict
+  rd.ir3.escape = Escape!: a problem whose answer seems to break the First Law
+  rd.ir3.evidence = Evidence: you cannot tell a robot from a very good person
+  rd.ir3.machines = The Evitable Conflict: the First Law for all humanity
+
+[rd5] Reading check · Computing Machinery and Intelligence
+  rd.tu.game = The imitation game replaces “Can machines think?”
+  rd.tu.univ = Digital computers, universality, and Turing’s prediction
+  rd.tu.obj = Answering the objections
+  rd.tu.learn = Learning machines: build a child and teach it
+
+[rd6] Reading check · The Dartmouth proposal
+  rd.da.conj = The conjecture and the plan
+  rd.da.probs = The seven problems they listed
+  rd.da.who = The four originators and what each wanted to study
+
+[rd7] Reading check · Some Moral and Technical Consequences of Automation
+  rd.wi.beyond = Machines can go beyond their designers
+  rd.wi.purpose = The purpose you put in must be the purpose you really want
+  rd.wi.speed = By the time we see the result, it may be too late
+
+[] Other ideas
+  gml.c4l9.valset = gml.c4l9.valset
+  gml.c4l9.l1zero = gml.c4l9.l1zero
+  gml.c4l7.ridgeobj = gml.c4l7.ridgeobj
+  gml.c4l9.p1 = gml.c4l9.p1
+  gml.c4l9.p2 = gml.c4l9.p2
+  gml.c4l9.p3 = gml.c4l9.p3
+  gml.c4l9.p4 = gml.c4l9.p4
+  gml.c4l9.p5 = gml.c4l9.p5
+  gml.c4l9.p6 = gml.c4l9.p6
+  gml.c4l9.p7 = gml.c4l9.p7
+  gml.c4l9.p8 = gml.c4l9.p8
+  gml.c4l9.p9 = gml.c4l9.p9
+  gml.c4l9.p10 = gml.c4l9.p10
