@@ -6576,7 +6576,7 @@ function paceModel() {
   const cw = FIU.length * SCH_W, cd = FIU.reduce((s, e) => s + SCH_W * entryShare(e), 0);
   const sched = x => TS.reduce((s, t, i) => s + W[i] * paceFrac(t, x), 0);
   const rd = (T.read || []).map(id => PENT[id]).filter(Boolean), rds = new Set(rd);
-  return {day, T, ci, next, read: rd, opt: (T.opt || []).map(id => PENT[id]).filter(Boolean), second: ents(T).filter(e => e.r === 2 && !rds.has(e)), own: own.map(x => x.e), carried: carried.map(x => x.e), later, p, f, L, left: T.to - day + 1, lag: (f - p) * L, path: {p: tot + cw ? (dn + cd) / (tot + cw) : 0, lag: paceLag(sched, dn, TS[0].from, TS[TS.length - 1].to, day)}};
+  return {day, T, ci, next, read: rd, opt: (T.opt || []).map(id => PENT[id]).filter(Boolean), second: ents(T).filter(e => e.r === 2 && !rds.has(e)), own: own.map(x => x.e), carried: carried.map(x => x.e), later, p, f, L, left: T.to - day + 1, lag: (f - p) * L, a, ids: new Set(all.map(x => x.e.id)), tot: tot + cw, dated: new Set(TS.reduce((o, t) => o.concat(t.ids), [])), path: {p: tot + cw ? (dn + cd) / (tot + cw) : 0, lag: paceLag(sched, dn, TS[0].from, TS[TS.length - 1].to, day)}};
 }
 /* where a step goes on from, and the words for it */
 function stepGo(e, H) { const d = pathDone();
@@ -6956,6 +6956,7 @@ function scPrompt(k, eid, rid, topic) { const e = PENT[eid], r = rid ? scReqs(ei
   if (r) o.push(`The exam: ${r.t}${r.due ? ', ' + r.due : ''}.` + (r.topics && r.topics.length ? '\nIt covers: ' + r.topics.join('; ') + '.' : ''));
   if (r && r.topics) { const w = r.topics.map(t => [t, scLes(t)]).filter(x => x[1]).map(([t, L]) => { const p = scPractice(L); return p.a ? `${t}: ${p.n} of ${p.a} right so far` : null; }).filter(Boolean); if (w.length) o.push('How I am doing: ' + w.join('; ') + '.'); }
   if (c.files && c.files.length) o.push('Class files in Canvas: ' + c.files.slice(0, 20).map(f => f.t + (f.u ? ' (' + f.u + ')' : '')).join('; ') + '.');
+  if (k === 'lesson') o.push('Progress numbers: ' + lvNumsFiu(e));
   o.push('Read the course’s material in Canvas through my Chrome first, and follow Master_SOP.md in the School project.');
   return o.join('\n\n'); }
 
@@ -7208,7 +7209,7 @@ function lvMsg(e, want) {
     const all = C.units.flat(), isDone = n => { const p = PLANBY[cid + n]; return planDone(p) || p.tick && d[p.tick]; }, nx = lvNext(cid), go = P && !isDone(P.n) ? P.n : 0, k = lvPart(PLANBY[cid + (go || (nx && nx.k === 'lesson' ? nx.n : 0))]);
     done = all.filter(isDone); started = all.filter(n => !done.includes(n) && (planStarted(PLANBY[cid + n]) || lvPart(PLANBY[cid + n]))).map(n => n + step(PLANBY[cid + n]));
     first = !nx ? 'I have finished the course. Ask me what I want to go over.' : go && nx.k !== 'lesson' ? `Start with ${nx.t}. Then teach Lesson ${go}, ${PLANBY[cid + go].title}.` : `Start with ${go ? `Lesson ${go}, ${PLANBY[cid + go].title}` : nx.t}${k ? `. Go on from step ${k + 1} of the section` : ''}.`;
-    return [...head, '', `From my app, ${dayLabel(T)}:`, `- App code: ${lvCode()}`, `- Lessons done: ${done.length ? done.join(', ') : 'none'}${started.length ? `. Started: ${started.join(', ')}` : ''}`, ...lvAsks(weak, often, due, other), '', first].join('\n');
+    return [...head, '', `From my app, ${dayLabel(T)}:`, `- App code: ${lvCode()}`, `- Progress numbers: ${lvNums(e, PLANBY[cid + (go || (nx && nx.k === 'lesson' ? nx.n : 0))])}`, `- Lessons done: ${done.length ? done.join(', ') : 'none'}${started.length ? `. Started: ${started.join(', ')}` : ''}`, ...lvAsks(weak, often, due, other), '', first].join('\n');
   }
   const L = lesOf(e), open = L.filter(x => !planDone(x.p) && !d[pKey(e, x.it)]), nm = p => (p.n ? `Lesson ${p.n}, ` : '') + p.title;
   if (e.id === GML) { const g = gmlCount(), ls = PLANS.filter(p => p.chapter && !planDone(p) && !chDone(p.chapter)); done = BOOK.chapters.filter(c => chDone(c.n)).map(c => 'Chapter ' + c.n); left = BOOK.chapters.filter(c => !chDone(c.n)).map(c => `c${c.n} = Chapter ${c.n}, ${c.title}`); started = ls.filter(p => planStarted(p) || lvPart(p)).map(p => `Chapter ${p.chapter}, ${nm(p)} [${p.id}]${step(p)}`); const p = P || ls[0]; first = p ? `Chapter ${p.chapter}, ${nm(p)} [${p.id}]` : g.cur != null ? 'Chapter ' + g.cur : ''; }
@@ -7219,7 +7220,15 @@ function lvMsg(e, want) {
   first = !first ? 'I have finished this one. Ask me what I want to go over.' : first === 'the beginning' ? `Start from ${k ? `step ${k + 1} of 8` : 'the beginning'}.` : quiz ? `Start with a short entry quiz on what I have finished. Then go on with ${first}.` : `Start with ${first}${k ? `. Go on from step ${k + 1} of 8` : ''}.`;
   /* Dec 29 (Roque): a step with a certificate keeps its own course, and Claude teaches beside it; a step Claude teaches alone has no outside course */
   const own = e.ct ? [`Certificate: ${e.ct} I take the course itself, and you teach beside it. Follow section 11b of the standard.`] : /^Exam: /.test(e.t) ? ['This is a stage exam. Follow section 11d of the standard.'] : /^Taught by Claude/.test(e.m || '') ? ['There is no outside course for this: you write it. Follow section 11c of the standard.'] : [];
-  return [...head, ...src, ...own, '', `From my app, ${dayLabel(T)}:`, `- App code: ${lvCode()}`, `- Step code: ${e.id}`, `- Done: ${done.length ? cap(done, 12) : 'nothing yet'}`, ...(started.length ? [`- Started: ${started.join('; ')}`] : []), ...(left.length ? [`- Still to do, with their codes: ${cap(left, 14)}`] : []), ...lvAsks(weak, often, due, other), '', first].join('\n');
+  return [...head, ...src, ...own, '', `From my app, ${dayLabel(T)}:`, `- App code: ${lvCode()}`, `- Step code: ${e.id}`, `- Progress numbers: ${lvNums(e, P)}`, `- Done: ${done.length ? cap(done, 12) : 'nothing yet'}`, ...(started.length ? [`- Started: ${started.join('; ')}`] : []), ...(left.length ? [`- Still to do, with their codes: ${cap(left, 14)}`] : []), ...lvAsks(weak, often, due, other), '', first].join('\n');
+}
+/* an FIU topic: its lesson does not move the bars by itself (Canvas work does), so each adds 0 */
+const lvNumsFiu = e => { const x = lvNums(PENT.pa000fece, null).split(' / '), sp = scProg(e.id); return ['0;' + x[0].split(';')[1], ...(sp && sp.has ? [`${e.t.split(' ').slice(0, 2).join(' ')};${(100 * sp.share).toFixed(3)};0`] : []), ...x.slice(-2).map(y => y.replace(/;[^;]*$/, ';0'))].join(' / '); };
+/* Dec 29 (Roque: "include the current lesson, current semester ... and entire path", "stand out with a progress bar"): the numbers behind the bars in a chat.
+   first part / course / semester / whole path. First part: how far the open lesson is; the semester's last day. Then name;percent now;points one lesson adds. bar.py on the progress branch draws them. */
+function lvNums(e, L) {
+  const M = paceModel(), f = x => (100 * x).toFixed(3), u = e.id === GML ? BOOK.chapters.length : e.parts ? partCount(e).a : 1, w = paceW(e), k0 = L ? lesThrough({p: L}) : lvPart(e) / LVSTEPS, end = new Date(M.T.to * 86400000).toISOString().slice(0, 10), nm = (LIVE[lvCid(e)] || {}).name || (e.id === GML ? 'Grokking ML' : lvName(e)).replace(/[;/]/g, ',');
+  return [`${k0.toFixed(3)};${end}`, ...(u > 1 ? [`${nm};${f(paceShare(e))};${f(1 / u)}`] : []), `${M.T.name.replace(/ \d{4}$/, '')};${f(M.p)};${f(M.ids.has(e.id) && M.a ? w / M.a / u : 0)}`, `Whole path;${f(M.path.p)};${f(M.dated.has(e.id) ? w / M.tot / u : 0)}`].join(' / ');
 }
 function lvAsks(weak, often, due, other) { const o = a => a.map(lvAsk).join('; '); return [`- Missed last time: ${weak.length ? o(weak) : 'nothing'}`, ...(often.length ? [`- Missed twice or more before, right last time: ${o(often)}`] : []), `- Due to be asked again: ${due.length ? o(due) : 'nothing'}`, ...(other.length ? [`- From my other courses, ask these in the opening too: ${o(other)}`] : [])]; }
 function liveCard(e) { if (!lvTeach(e)) return ''; const cid = lvCid(e), nx = cid ? lvNext(cid) : null, last = lvLast(e);
