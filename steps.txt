@@ -73,6 +73,7 @@ pdf4b747d | all | Situational Awareness: The Decade Ahead |
 p72850239 | all | The Laws of Thought: The Quest for a Mathematical Theory of the Mind | 
 p0e3adc85 | all | Andrej Karpathy: AGI Is Still a Decade Away | 
 p70ca68fd | all | 2001: A Space Odyssey | 
+p7ffb2acf | all | An Enquiry Concerning Human Understanding | 
 p402a8c79 | all | Docker basics: run code in a sealed box | 
 pec1edf83 | l1,l2,l3 | SVD and PCA | l1 = Lesson 1: The singular value decomposition as three moves; l2 = Lesson 2: Keeping the largest pieces: low-rank approximation; l3 = Lesson 3: PCA on real data, and what it can miss
 p13f3edfe | all | Information Theory: A Tutorial Introduction | 
@@ -143,6 +144,7 @@ pfc04a62c | all | Async Control: Stress-testing Asynchronous Control Measures fo
 pcfae1599 | all | Recommendations for Technical AI Safety Research Directions | 
 p2b85f78d | all | Tips for Empirical Alignment Research | 
 p53a57ee9 | all | Shallow Review of Technical AI Safety, 2026 | 
+p787bb0a0 | all | The Elements of Moral Philosophy | 
 pe474c5cd | all | BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | 
 p36ff96af | all | Language Models are Unsupervised Multitask Learners | 
 pe4c27d1e | all | Language Models are Few-Shot Learners | 
@@ -161,6 +163,7 @@ p0abe8149 | all | Auto-Encoding Variational Bayes |
 p8546c1b3 | all | Generative Adversarial Networks | 
 pe7f84c6d | all | Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks | 
 pf39dc956 | all | Dissociating Language and Thought in Large Language Models | 
+p722038dc | all | Philosophical Investigations | 
 p4d979583 | all | Zoom In: An Introduction to Circuits | 
 pf63f03bd | all | A Mathematical Framework for Transformer Circuits | 
 p3c8a2e6d | all | Toy Models of Superposition | 
@@ -221,6 +224,7 @@ pbef11015 | all | Direct Preference Optimization: Your Language Model is Secretl
 pf6199bae | all | Scaling Laws for Reward Model Overoptimization | 
 p08416ae9 | all | Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback | 
 p079ef8b2 | all | Towards Understanding Sycophancy in Language Models | 
+p9eba60cf | all | Artificial Intelligence, Values, and Alignment | 
 pff2f12ab | all | Risks from Learned Optimization in Advanced Machine Learning Systems | 
 pfbfb1e4e | all | Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision | 
 p5232403a | all | AI Control: Improving Safety Despite Intentional Subversion | 
@@ -299,6 +303,9 @@ p48adca03 | all | Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI |
 p51983678 | all | The Structure of Scientific Revolutions | 
 p0ba31397 | all | Permutation City | 
 pa025bf3a | all | “Surely You’re Joking, Mr. Feynman!”: Adventures of a Curious Character | 
+p6ec12bb4 | all | Facing Up to the Problem of Consciousness | 
+p85e6dac0 | all | The AI Mirror: How to Reclaim Our Humanity in an Age of Machine Thinking | 
+p6a6eaaa4 | all | Reasons and Persons | 
 pbfbe94ef | all | Intriguing Properties of Neural Networks | 
 pf179a9be | all | Explaining and Harnessing Adversarial Examples | 
 p08df9b0b | all | Towards Deep Learning Models Resistant to Adversarial Attacks | 
