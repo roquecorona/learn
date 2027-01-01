@@ -11,6 +11,7 @@ p93bd64a5 | rd1,rd2,rd3,rd4 | Software Construction | rd1 = Testing; rd2 = Code 
 pb0c7feba | c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13 | Grokking Machine Learning | c1 = Chapter 1, What is machine learning?; c2 = Chapter 2, Types of machine learning; c3 = Chapter 3, Linear regression; c4 = Chapter 4, Underfitting, overfitting, testing and regularization; c5 = Chapter 5, The perceptron algorithm; c6 = Chapter 6, Logistic classifiers; c7 = Chapter 7, Measuring classification models; c8 = Chapter 8, Naive Bayes; c9 = Chapter 9, Decision trees; c10 = Chapter 10, Neural networks; c11 = Chapter 11, Support vector machines and kernels; c12 = Chapter 12, Ensemble learning; c13 = Chapter 13, A real-life project
 ped2af6a4 | all | MIT 18.06SC Linear Algebra, Gilbert Strang (OpenCourseWare) | 
 p2ae104f5 | all | Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter | 
+p400b1083 | l1,l2,l3,l4 | Reading math | l1 = Lesson 1: Symbols as sentences: sums, products, subscripts and sets; l2 = Lesson 2: Unpacking a formula: shapes, units, and trying small numbers; l3 = Lesson 3: “For all”, “there exists”, “if and only if”: what a statement really promises; l4 = Lesson 4: Following a short proof, and finding the step where it would break
 p4c10ba0c | l1,l2,l3 | Reading research papers | l1 = Lesson 1: What each part of a paper is for, and the order to read them in; l2 = Lesson 2: Reading a results table and a figure; l3 = Lesson 3: What the paper shows, what it only claims, and what would change your mind
 p234dbcd6 | repo1,repo2,repo3,model4,model5,model6,model7,ship8,ship9 | Electricity model | repo1 = Create a public GitHub repository with a one-line README and an MIT license; repo2 = Add the raw data file and one sentence on where it came from; repo3 = Set the project up with uv so one command installs everything it needs; model4 = One notebook that runs from top to bottom: load, clean, split into training and test data, train, score; model5 = Add a baseline to beat: always predict the average, and report its error; model6 = Report the test error of your model beside the baseline in one small table (mean absolute error and root mean squared error); model7 = Two plots: predicted against actual, and the error month by month; ship8 = Clone the repository into an empty folder and run it from scratch, then fix whatever broke; ship9 = Finish the README: what the model predicts, the data, how to run it, the table, the two plots, and three limits of the model
 p1d269360 | draft1,draft2,draft3,draft4,draft5,draft6,draft7,edit8,edit9,edit10 | Write-up 1 | draft1 = One sentence: what the model predicts and how well; draft2 = The question it answers and who would care, in a short paragraph; draft3 = The data in two sentences and one plot; draft4 = How you tested it: the split, the baseline, and what the error number means in plain words; draft5 = The result: the table and one plot; draft6 = Where it fails: two concrete cases; draft7 = What you would do next, in three sentences; edit8 = Cut it to under 800 words and define every term the first time it appears; edit9 = Read it aloud once and fix every sentence you stumble on; edit10 = Publish it and link it from the repository README
@@ -52,9 +53,11 @@ pf51d2a31 | all | Agent Skills with Anthropic (DeepLearning.AI) |
 pe8aef565 | wk1,wk2,wk3 | CS50 SQL | wk1 = Querying; wk2 = Relating; wk3 = Designing
 paf6ee793 | t1,t2,t3,t4,t5 | Rule-based tests | t1 = Read the Hypothesis quickstart and run its first example; t2 = Write three rules for the electricity page, such as: predicted use is never negative; t3 = Turn each rule into a test and run it; t4 = Ask the AI for two more rules, and keep only the ones you agree are true; t5 = Add them to the checks that run on every push
 pa54a57af | l1,l2,l3,l4 | Gradients | l1 = Lesson 1: Slope in one direction: partial derivatives; l2 = Lesson 2: The gradient: the direction that raises a function fastest; l3 = Lesson 3: The chain rule through a small network, by hand; l4 = Lesson 4: The same chain rule with matrices, and checking it with numbers
+pedd60d46 | l1,l2,l3 | Probability to loss | l1 = Lesson 1: Likelihood: which model makes this data least surprising?; l2 = Lesson 2: Logs, surprise and cross-entropy; l3 = Lesson 3: Entropy and the distance between two distributions: the loss inside every language model
 p75e8be1f | c1,c2,c3,c4,c5,c6,c7 | 3Blue1Brown Neural Networks | c1 = But what is a neural network?; c2 = Gradient descent, how neural networks learn; c3 = Backpropagation, intuitively; c4 = Backpropagation calculus; c5 = Transformers, the tech behind LLMs; c6 = Attention in transformers, step-by-step; c7 = How might LLMs store facts
 pe854991e | all | A neural network in NumPy that reads handwritten digits | 
 pc4656908 | l1,l2,l3,l4 | Tensors and shapes | l1 = Lesson 1: What a tensor is: axes, shape, and what each axis means; l2 = Lesson 2: Reshape, transpose and broadcasting; l3 = Lesson 3: einsum and einops: saying which axes to combine; l4 = Lesson 4: Finding a shape error: silent ones and loud ones
+p18de75c6 | l1,l2,l3 | Reading code | l1 = Lesson 1: Getting your bearings: the map, the entry point, the tests; l2 = Lesson 2: Following one request through the code with a debugger; l3 = Lesson 3: Making one small change safely, in a real open-source machine learning project
 p3d8c6be5 | p1,p2,p3,p4,p5,p6,p7,p8 | Zero to Hero | p1 = The spelled-out intro to neural networks and backpropagation: building micrograd; p2 = The spelled-out intro to language modeling: building makemore; p3 = Building makemore Part 2: MLP; p4 = Building makemore Part 3: Activations & Gradients, BatchNorm; p5 = Building makemore Part 4: Becoming a Backprop Ninja; p6 = Building makemore Part 5: Building a WaveNet; p7 = Let's build GPT: from scratch, in code, spelled out.; p8 = Let's build the GPT Tokenizer
 p2000cfbf | all | Hands-On Machine Learning with Scikit-Learn and PyTorch: Concepts, Tools, and Techniques to Build Intelligent Systems | 
 pba0bd570 | all | CS50's Introduction to Artificial Intelligence with Python (CS50 AI) | 
@@ -79,13 +82,17 @@ pec1edf83 | l1,l2,l3 | SVD and PCA | l1 = Lesson 1: The singular value decomposi
 p13f3edfe | all | Information Theory: A Tutorial Introduction | 
 pe3f9c20c | all | Understanding Deep Learning | 
 pf4e690bd | p1,p2,p3,p4,p5 | ARENA Fundamentals | p1 = Ray Tracing; p2 = CNNs & ResNets; p3 = Optimisation & Hyperparameters; p4 = Backpropagation; p5 = GANs & VAEs
+pbd66ed48 | l1,l2,l3 | Numbers in a computer | l1 = Lesson 1: How a number is stored, and what 16 bits cannot hold; l2 = Lesson 2: Overflow, underflow and the log-sum-exp trick; l3 = Lesson 3: When the loss becomes “not a number”: tracing it back and fixing it
 p33a43ac2 | l1,l2,l3,l4 | Debugging training | l1 = Lesson 1: Checks before training: one batch, known answers, the starting loss; l2 = Lesson 2: Reading loss curves; l3 = Lesson 3: Faults in the data and the labels; l4 = Lesson 4: Faults in the model and the optimizer: a full case, unaided
+p0be144b6 | l1,l2,l3 | Estimating on paper | l1 = Lesson 1: Counting parameters and the memory they need; l2 = Lesson 2: Counting the arithmetic: how long will it take?; l3 = Lesson 3: From hours to dollars, and checking the estimate against a real run
 p49826892 | all | Train a ResNet on CIFAR-10 on a rented GPU | 
 p4543756a | all | Evaluating AI Agents (DeepLearning.AI) | 
 p138b3c7c | l1,l2,l3,l4 | Designing an experiment | l1 = Lesson 1: From a topic to a question one experiment can answer; l2 = Lesson 2: Baselines, controls and changing one thing at a time; l3 = Lesson 3: Does the test measure what you say it measures?; l4 = Lesson 4: Write the plan before you run it: what result would change your mind
 pc47a777d | read1,read2,read3,run4,run5,run6,run7,next8,next9,next10,next11 | Coding agents, part 1 | read1 = Read ImpossibleBench and write its main claim, its measure and its main result in your own words; read2 = Write what you expect to find before you run anything; read3 = Look for newer studies of agents that cheat or claim work they did not do, starting with OverclaimBench, and list what is already answered; run4 = Install it and run 10 tasks on one model; run5 = Set a spending limit, then run two models on the same tasks, both the normal and the impossible versions; run6 = Put an error bar on each cheating rate and on the difference (Miller 2024); run7 = Read 20 transcripts and name the ways the agents cheat; next8 = Write one page: question, hypotheses, baselines, measures, sample size, how you will read the results; next9 = Check it against five points: what varies, what you change on purpose, how the outcome is measured, how chance variation is handled, how far the result can reach; next10 = Ask one person outside the project to read it, and note their objections; next11 = Publish the repeat: code, table and what differed from the paper
+p697388e6 | l1,l2,l3 | Trends and forecasts | l1 = Lesson 1: Straight lines on log charts: what doubling time means; l2 = Lesson 2: How a forecast is built, and where it could break; l3 = Lesson 3: Your own forecasts: numbers, dates, and keeping score
 p5ce25516 | v1,v2,v3,r1 | AI hardware and chips | v1 = How are Microchips Made? (CPU manufacturing process steps); v2 = The machines that print chips (lithography); v3 = How a GPU works; r1 = CSET: AI Chips: What They Are and Why They Matter (Khan and Mann, 2020)
 pcb9b499e | p1,p2,p3,p4,p5,p6,p7 | BlueDot Technical AI Safety | p1 = Apply for a cohort; p2 = The technical challenge with AI; p3 = Training safer models; p4 = Detecting danger; p5 = Understanding AI; p6 = Minimising harm; p7 = Start contributing
+p16f462f6 | l1,l2,l3 | Fairness | l1 = Lesson 1: Same accuracy, different errors: looking inside a confusion matrix by group; l2 = Lesson 2: Three definitions of fair, and why they collide; l3 = Lesson 3: Where unfairness enters: the data, the label, and the use
 pd0a8e18e | p1,p2,p3,p4,p5,p6,p7,p8 | AI Safety, Ethics, and Society | p1 = Overview of Catastrophic AI Risks; p2 = Artificial Intelligence Fundamentals; p3 = Single-Agent Safety; p4 = Safety Engineering; p5 = Complex Systems; p6 = Beneficial AI and Machine Ethics; p7 = Collective Action Problems; p8 = Governance
 p2c16ae60 | big,q,talk | Exam: Deep learning from scratch | big = The big picture: how everything in this stage connects; q = The exam: questions across the stage, no help; talk = Explain a network you wrote, line by line, and the result of your first safety study
 p98ad5349 | all | Google Cloud Associate Cloud Engineer certification | 
@@ -108,6 +115,8 @@ pe4c6c4aa | all | Models of the Mind: How Physics, Engineering and Mathematics H
 pe82aa4e2 | all | Gradient-Based Learning Applied to Document Recognition | 
 pe939cd5f | all | Long Short-Term Memory | 
 p9bd595f8 | all | Genius Makers: The Mavericks Who Brought AI to Google, Facebook, and the World | 
+p8223a332 | all | An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale | 
+pd562fef2 | all | Transformer Math 101 | 
 p32e3a4f1 | all | ImpossibleBench: Measuring LLMs’ Propensity of Exploiting Test Cases | 
 p919cb3a6 | all | Demystifying Evals for AI Agents | 
 p94b0d75c | all | Effective Context Engineering for AI Agents | 
@@ -118,6 +127,7 @@ pd539cb01 | all | Goal Misgeneralization: Why Correct Specifications Aren’t En
 pa8ba1f05 | all | Is Power-Seeking AI an Existential Risk? | 
 p29575f93 | all | Establishing Best Practices for Building Rigorous Agentic Benchmarks | 
 p5b79c6e8 | all | Natural Emergent Misalignment from Reward Hacking in Production RL | 
+p5bd12e6c | all | Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification | 
 p7a597c63 | p1,p2,p3,p4,p5,p6,p7 | Build an LLM from Scratch | p1 = Understanding large language models; p2 = Working with text data; p3 = Coding attention mechanisms; p4 = Implementing a GPT model from scratch to generate text; p5 = Pretraining on unlabeled data; p6 = Fine-tuning for classification; p7 = Fine-tuning to follow instructions
 pd7cc718f | all | Publish a GPT built from scratch | 
 p79bb74c9 | b1,b2,b3,b4,b5,u6,u7,u8 | Tiny coding agent | b1 = Read Building Effective Agents; b2 = Send one message to a model and print the reply; b3 = Give it one tool, reading a file, and run the tool when the model asks for it; b4 = Add writing a file and running the tests, only inside one folder and inside Docker; b5 = Put it in a loop with a limit on steps and on spending; u6 = Have it fix one failing test in a small project; u7 = Save a log of every step and what it cost; u8 = Write down three ways it failed, and what a real agent does about each
@@ -131,13 +141,17 @@ pf2f9373a | all | All Systems Red |
 pa67dd888 | all | Her | 
 p50addf4e | s1,s2,s3 | Secure Code Game | s1 = Season 3: attacks on language models, about 1.5 hours; s2 = Season 4: attack an AI agent, about 2 hours; s3 = Write one rule you will follow with your own agents because of what worked
 pbddbd886 | all | Introduction to Subagents (Anthropic Academy) | 
+p252dafad | l1,l2,l3 | Reading transcripts | l1 = Lesson 1: Reading with open eyes: notes first, categories later; l2 = Lesson 2: Turning notes into a code book, and checking that two readers agree; l3 = Lesson 3: Letting a model do the sorting, and proving that it sorts well
+pa4d4ace4 | l1,l2,l3 | Agents for research | l1 = Lesson 1: What to hand over, and what to keep; l2 = Lesson 2: Checks that do not trust the agent: known answers, planted errors, reruns; l3 = Lesson 3: A full small study run by agents, which you then try to break
 pc55af033 | plan1,plan2,plan3,build4,build5,build6,run7,run8,run9,pub10,pub11,pub12,pub13 | Coding agents, part 2 | plan1 = Search for new studies, and change the question if it has been answered; plan2 = Update the design page and freeze it: models, tasks, checks to compare, number of runs; plan3 = Work out how many tasks and runs you need for the error bars to separate the checks (Miller 2024); build4 = Split the supporting code into pieces two or three agents can build separately, each with its own tests; build5 = Have a separate agent review each piece against your design page, then read it yourself; build6 = Record every step and what it cost; run7 = Run every check on the same transcripts; run8 = For each check, report how many false claims it catches, how many honest ones it flags, and its cost, each with an error bar; run9 = Read a sample of transcripts and sort the misses into named kinds; pub10 = Write it up: question, method, results with error bars, limits; pub11 = Publish the code and data so someone else can rerun it; pub12 = Ask one outside reader to try to break your main claim, and answer them in the write-up; pub13 = Paste the links on this step
 p911d6a29 | all | Neel Nanda: How to Become a Mechanistic Interpretability Researcher | 
 p28d41479 | l1,l2,l3 | Cause and effect | l1 = Lesson 1: Going together is not causing: hidden common causes; l2 = Lesson 2: Interventions: change it and see; l3 = Lesson 3: The same idea inside a model: ablation and patching
 pa6373bf5 | c1,c2,b1,b2,b3 | ARENA Transformer Interpretability | c1 = Transformers from Scratch; c2 = Introduction to Mechanistic Interpretability; b1 = Superposition; b2 = Interpretability with SAEs; b3 = Indirect Object Identification
 pc11b7840 | all | Replicate one result from Toy Models of Superposition | 
 p2e5575f7 | l1,l2,l3,l4 | Writing up research | l1 = Lesson 1: One claim, and the evidence for it; l2 = Lesson 2: A chart that makes one point honestly; l3 = Lesson 3: Methods and limits: what a reader needs to check you; l4 = Lesson 4: Explain it aloud in five minutes, then answer hard questions
+p7c470b5d | l1,l2,l3 | Training data | l1 = Lesson 1: From web pages to training text: filters, duplicates and what gets lost; l2 = Lesson 2: Labels and ratings: the people behind them, and disagreement; l3 = Lesson 3: Leaks: when the test was in the training data
 p1ed4524c | all | One interpretability project: linear probes on an open model | 
+p9481436a | l1,l2,l3 | Research taste | l1 = Lesson 1: Guess the result first: predicting papers before reading their findings; l2 = Lesson 2: What makes a question important, possible, and not already taken; l3 = Lesson 3: Killing an idea: the cheapest test that could end it
 pc07f06e2 | big,q,talk | Exam: Transformers and interpretability | big = The big picture: how everything in this stage connects; q = The exam: questions across the stage, no help; talk = Explain a transformer you wrote, and defend one of your write-ups
 p2bec14b7 | all | PyTorch Certified Associate (PTCA) | 
 pfc04a62c | all | Async Control: Stress-testing Asynchronous Control Measures for LLM Agents | 
@@ -145,6 +159,9 @@ pcfae1599 | all | Recommendations for Technical AI Safety Research Directions |
 p2b85f78d | all | Tips for Empirical Alignment Research | 
 p53a57ee9 | all | Shallow Review of Technical AI Safety, 2026 | 
 p787bb0a0 | all | The Elements of Moral Philosophy | 
+p245e1e45 | all | Research Taste Exercises | 
+pa009e8f8 | all | My Research Process: Understanding and Cultivating Research Taste | 
+p55cc5eeb | all | A Pipeline for Transcript Analysis Using Inspect Scout | 
 pe474c5cd | all | BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | 
 p36ff96af | all | Language Models are Unsupervised Multitask Learners | 
 pe4c27d1e | all | Language Models are Few-Shot Learners | 
@@ -164,6 +181,9 @@ p8546c1b3 | all | Generative Adversarial Networks |
 pe7f84c6d | all | Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks | 
 pf39dc956 | all | Dissociating Language and Thought in Large Language Models | 
 p722038dc | all | Philosophical Investigations | 
+p9d86cc50 | all | On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? | 
+p5cfae1d8 | all | Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer | 
+p5f5ade09 | all | DeepSeek-V3 Technical Report | 
 p4d979583 | all | Zoom In: An Introduction to Circuits | 
 pf63f03bd | all | A Mathematical Framework for Transformer Circuits | 
 p3c8a2e6d | all | Toy Models of Superposition | 
@@ -189,6 +209,7 @@ p8f87d895 | all | A Brief History of Intelligence: Evolution, AI, and the Five B
 p4ac349d8 | all | Taking AI Welfare Seriously | 
 p948f2cc4 | p1,p2,p3,p4 | ARENA LLM Evaluations | p1 = Eval Design & Threat Modelling; p2 = Model-written Evals; p3 = Running Evals with Inspect; p4 = Building and Evaluating LLM Agents
 p7a9a01c0 | l1,l2,l3 | Threat modeling | l1 = Lesson 1: What you are protecting, from what, and what you assume; l2 = Lesson 2: Attack your own safeguard: ways around a monitor; l3 = Lesson 3: A safety case: the claim, the argument and the evidence
+pf64b95f5 | l1,l2,l3 | How minds learn | l1 = Lesson 1: What babies know before anyone teaches them; l2 = Lesson 2: Learning by prediction error: dopamine and reinforcement learning; l3 = Lesson 3: Curiosity, play and causes: what is still missing
 pa1515053 | all | Flagship, part 1: an evaluation, a monitor and a probe on the same transcripts | 
 pf9fcf3c5 | all | Grokking Deep Reinforcement Learning | 
 p0febf21c | all | The Strategy of Conflict | 
@@ -217,6 +238,7 @@ pfdf5c663 | all | Levels of AGI for Operationalizing Progress on the Path to AGI
 pcb4e82aa | all | A Definition of AGI | 
 pe346b6f5 | all | Building Machines That Learn and Think Like People | 
 p6d5d806a | all | Ex Machina | 
+p27a44f78 | all | Judgment under Uncertainty: Heuristics and Biases | 
 p0c8c81f1 | all | Deep Reinforcement Learning from Human Preferences | 
 p36ff562c | all | Training Language Models to Follow Instructions with Human Feedback | 
 p0727218b | all | Constitutional AI: Harmlessness from AI Feedback | 
@@ -247,9 +269,11 @@ p5fe48361 | all | Buck Shlegeris on Controlling AI That Wants to Take Over, So W
 p6212f2f4 | all | Flagship, part 2: results, write-up and a workshop submission | 
 p47719710 | all | Contribute to an open-source machine learning library | 
 pfa5e6713 | p1,p2,p3,p4,p5 | ARENA Reinforcement Learning | p1 = Reinforcement Learning: The Basics; p2 = Deep Q-Learning; p3 = Vanilla Policy Gradient; p4 = Proximal Policy Optimisation; p5 = RL from Human Feedback
+p66d53dab | l1,l2,l3 | Many GPUs | l1 = Lesson 1: Copies, slices and stages: three ways to split the work; l2 = Lesson 2: The price of talking: when the network is the bottleneck; l3 = Lesson 3: Choosing a plan for a given model and set of machines
 pdd5f158e | all | Run open models fast: vLLM, GPU memory and quantization | 
 p6da40468 | all | Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems | 
 pd95482af | no1,no2,ai3,ai4,sys5,sys6 | Interview practice | no1 = Ten timed problems in Python, 45 minutes each, nothing looked up; no2 = Explain one of your own models out loud in five minutes, then answer three follow-up questions; ai3 = Take a small repository you have never seen: find and fix a bug with an AI’s help in 60 minutes, saying why you accept or reject each change; ai4 = Do it twice more on different repositories, and note what you failed to check; sys5 = Design an evaluation platform on a whiteboard: data, runs, scoring, failures, cost; sys6 = Design a training system the same way
+paeb9b1c9 | l1,l2,l3,l4 | AI debates | l1 = Lesson 1: How close is human-level AI?; l2 = Lesson 2: Do language models understand?; l3 = Lesson 3: Is losing control a real risk?; l4 = Lesson 4: Open or closed models? Your own position, defended aloud
 pf9ecb6ed | big,q,talk | Exam: Evaluations and research engineering | big = The big picture: how everything in this stage connects; q = The exam: questions across the stage, no help; talk = Present your flagship project as you would in a fellowship interview
 pce3b952e | all | How to Scale Your Model: A Systems View of LLMs on TPUs | 
 pf73569e4 | l1,l2,l3 | World models and robots | l1 = Lesson 1: Learning to predict what happens next: world models; l2 = Lesson 2: Why robots are hard: bodies, data and the real world; l3 = Lesson 3: AI for science: what made AlphaFold work, and where else that fits
@@ -271,6 +295,10 @@ pa7aeebbf | all | A Path Towards Autonomous Machine Intelligence |
 p337f1d1e | all | World Models | 
 p0bd33a1d | all | Intelligence without Representation | 
 p3e6c8901 | all | Stories of Your Life and Others | 
+p802968b7 | all | FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness | 
+p37d99fcf | all | Mamba: Linear-Time Sequence Modeling with Selective State Spaces | 
+pdf6fd8c6 | all | Highly Accurate Protein Structure Prediction with AlphaFold | 
+p8b07ed23 | l1,l2,l3 | Explaining AI | l1 = Lesson 1: One page for a busy reader: the answer first; l2 = Lesson 2: Being honest about what you do not know without losing the room; l3 = Lesson 3: A briefing with hard questions, in voice
 p7fe91ef7 | all | Submit a workshop paper | 
 p57c6f6c7 | p1,p2,b3,b4,b5,k6,k7 | Safety tool | p1 = Ask three people who might use it what they do today; p2 = Write one page: what it does, what it will not do, and how you will know it works; b3 = Split the work among several agents, each piece with its own tests; b4 = Run the tests, a security check and a separate review on every change; b5 = Get someone else to install it from the README alone, and fix what stops them; k6 = Release version 1 and tell the people who would use it; k7 = Answer every issue for six months, and release at least two updates
 p8634d6e1 | all | Enter one Gray Swan Arena red-teaming competition | 
@@ -317,6 +345,7 @@ p3cf10c43 | all | On Evaluating Adversarial Robustness |
 p2342f40c | all | Many-shot Jailbreaking | 
 p9ea49aa8 | all | NIST AI Risk Management Framework | 
 p9529ac8b | all | EU AI Act: what it requires and of whom | 
+p6e41adba | l1,l2,l3 | Economics of AI | l1 = Lesson 1: Tasks, not jobs: how automation changes work; l2 = Lesson 2: Why productivity lags behind the technology; l3 = Lesson 3: Who captures the gains: chips, models, apps, workers
 p9359d7b3 | all | Google Cloud Professional Machine Learning Engineer | 
 p15ed378d | all | IAPP AI Governance Professional (AIGP) | 
 pedbe0b96 | all | Compute Trends Across Three Eras of Machine Learning | 
