@@ -130,6 +130,7 @@ p5b79c6e8 | all | Natural Emergent Misalignment from Reward Hacking in Productio
 p5bd12e6c | all | Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification | 
 p7a597c63 | p1,p2,p3,p4,p5,p6,p7 | Build an LLM from Scratch | p1 = Understanding large language models; p2 = Working with text data; p3 = Coding attention mechanisms; p4 = Implementing a GPT model from scratch to generate text; p5 = Pretraining on unlabeled data; p6 = Fine-tuning for classification; p7 = Fine-tuning to follow instructions
 pd7cc718f | all | Publish a GPT built from scratch | 
+pe1073fe2 | l1,l2,l3,l4,l5,l6 | World models and JEPA | l1 = Lesson 1: What a world model is, and what it lets you do; l2 = Lesson 2: Predicting meaning instead of pixels: the JEPA idea; l3 = Lesson 3: Why these models collapse, and how that is stopped; l4 = Lesson 4: Planning inside a learned world; l5 = Lesson 5: Language models and world models: rivals, or two ends of one line?; l6 = Lesson 6: When a planner’s world model is wrong: what goes wrong next
 p79bb74c9 | b1,b2,b3,b4,b5,u6,u7,u8 | Tiny coding agent | b1 = Read Building Effective Agents; b2 = Send one message to a model and print the reply; b3 = Give it one tool, reading a file, and run the tool when the model asks for it; b4 = Add writing a file and running the tests, only inside one folder and inside Docker; b5 = Put it in a loop with a limit on steps and on spending; u6 = Have it fix one failing test in a small project; u7 = Save a log of every step and what it cost; u8 = Write down three ways it failed, and what a real agent does about each
 p7c612501 | c1,c2,c3 | Stanford CS146S | c1 = How coding agents work inside; c2 = Reviewing code that agents wrote; c3 = Security in code that agents wrote
 p63384ce2 | all | Building Effective Agents | 
@@ -139,6 +140,8 @@ p607c6999 | all | ELIZA—A Computer Program for the Study of Natural Language C
 p64042938 | all | The Curious Case of Neural Text Degeneration | 
 pf2f9373a | all | All Systems Red | 
 pa67dd888 | all | Her | 
+p3bb099b9 | all | Deep Learning, DS-GA 1008: Energy-Based Models | 
+p6e9baf9b | all | The Nature of Explanation | 
 p50addf4e | s1,s2,s3 | Secure Code Game | s1 = Season 3: attacks on language models, about 1.5 hours; s2 = Season 4: attack an AI agent, about 2 hours; s3 = Write one rule you will follow with your own agents because of what worked
 pbddbd886 | all | Introduction to Subagents (Anthropic Academy) | 
 p252dafad | l1,l2,l3 | Reading transcripts | l1 = Lesson 1: Reading with open eyes: notes first, categories later; l2 = Lesson 2: Turning notes into a code book, and checking that two readers agree; l3 = Lesson 3: Letting a model do the sorting, and proving that it sorts well
@@ -184,6 +187,7 @@ p722038dc | all | Philosophical Investigations |
 p9d86cc50 | all | On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? | 
 p5cfae1d8 | all | Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer | 
 p5f5ade09 | all | DeepSeek-V3 Technical Report | 
+p74048dfe | all | More Is Different | 
 p4d979583 | all | Zoom In: An Introduction to Circuits | 
 pf63f03bd | all | A Mathematical Framework for Transformer Circuits | 
 p3c8a2e6d | all | Toy Models of Superposition | 
@@ -270,13 +274,13 @@ p6212f2f4 | all | Flagship, part 2: results, write-up and a workshop submission 
 p47719710 | all | Contribute to an open-source machine learning library | 
 pfa5e6713 | p1,p2,p3,p4,p5 | ARENA Reinforcement Learning | p1 = Reinforcement Learning: The Basics; p2 = Deep Q-Learning; p3 = Vanilla Policy Gradient; p4 = Proximal Policy Optimisation; p5 = RL from Human Feedback
 p66d53dab | l1,l2,l3 | Many GPUs | l1 = Lesson 1: Copies, slices and stages: three ways to split the work; l2 = Lesson 2: The price of talking: when the network is the bottleneck; l3 = Lesson 3: Choosing a plan for a given model and set of machines
-pdd5f158e | all | Run open models fast: vLLM, GPU memory and quantization | 
 p6da40468 | all | Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems | 
 pd95482af | no1,no2,ai3,ai4,sys5,sys6 | Interview practice | no1 = Ten timed problems in Python, 45 minutes each, nothing looked up; no2 = Explain one of your own models out loud in five minutes, then answer three follow-up questions; ai3 = Take a small repository you have never seen: find and fix a bug with an AI’s help in 60 minutes, saying why you accept or reject each change; ai4 = Do it twice more on different repositories, and note what you failed to check; sys5 = Design an evaluation platform on a whiteboard: data, runs, scoring, failures, cost; sys6 = Design a training system the same way
 paeb9b1c9 | l1,l2,l3,l4 | AI debates | l1 = Lesson 1: How close is human-level AI?; l2 = Lesson 2: Do language models understand?; l3 = Lesson 3: Is losing control a real risk?; l4 = Lesson 4: Open or closed models? Your own position, defended aloud
 pf9ecb6ed | big,q,talk | Exam: Evaluations and research engineering | big = The big picture: how everything in this stage connects; q = The exam: questions across the stage, no help; talk = Present your flagship project as you would in a fellowship interview
-pce3b952e | all | How to Scale Your Model: A Systems View of LLMs on TPUs | 
-pf73569e4 | l1,l2,l3 | World models and robots | l1 = Lesson 1: Learning to predict what happens next: world models; l2 = Lesson 2: Why robots are hard: bodies, data and the real world; l3 = Lesson 3: AI for science: what made AlphaFold work, and where else that fits
+p3c72fabf | l1,l2,l3,l4,l5 | How robots move | l1 = Lesson 1: Frames and joints: where is the hand?; l2 = Lesson 2: From a goal to motor commands: feedback control; l3 = Lesson 3: Learning by copying: imitation, and why small errors grow; l4 = Lesson 4: Learning by trying: reinforcement learning in a simulator; l5 = Lesson 5: From simulator to real robot, and how to test a policy honestly
+pdb9577d4 | l1,l2,l3,l4,l5,l6 | Robot arm project | l1 = Install LeRobot and a MuJoCo simulation of the SO-101 arm; l2 = Choose one task, and write the test first: 50 starting positions, some never seen in training; l3 = Record or download demonstrations, and look at ten of them; l4 = Train an imitation policy, and measure how often it succeeds, with error bars; l5 = Change one thing: more data, different lighting, or a new object. Measure again; l6 = Publish the code, a short video and one page on where it fails
+pf73569e4 | l1,l2 | AI for science | l1 = Lesson 1: What made AlphaFold work: data, a fair test and a good question; l2 = Lesson 2: Where else that fits, and where it does not
 pb8f04074 | l1,l2,l3,l4,l5 | Fine-tune with LoRA | l1 = Choose one narrow task and a public dataset for it; l2 = Write the test set first and score the untouched model; l3 = Fine-tune a small open model with LoRA; l4 = Score it again, with error bars, and check what it got worse at; l5 = Publish the code and a one-page write-up
 pbe4ee587 | l1,l2,l3,l4,l5,l6 | Retrieval and tools app | l1 = Pick a public set of documents and write 30 questions with known answers; l2 = Build search over the documents and check it finds the right pages; l3 = Add the model, with answers that point to their source; l4 = Add one tool it can call; l5 = Score it on the 30 questions, change one thing, and score it again; l6 = Publish the code and the results
 p2c1f05a7 | all | Human-Level Control Through Deep Reinforcement Learning | 
@@ -298,22 +302,27 @@ p3e6c8901 | all | Stories of Your Life and Others |
 p802968b7 | all | FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness | 
 p37d99fcf | all | Mamba: Linear-Time Sequence Modeling with Selective State Spaces | 
 pdf6fd8c6 | all | Highly Accurate Protein Structure Prediction with AlphaFold | 
+p7630229a | all | Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model | 
+p702011fb | all | Mastering Diverse Domains through World Models | 
+p51502686 | all | Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture | 
+p29db9456 | all | V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning | 
+pc93414a6 | all | LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels | 
+p1df5a6f2 | all | Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware | 
+p22db1c46 | all | RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control | 
+pd6496e14 | all | Why Today’s Humanoids Won’t Learn Dexterity | 
+p413ba955 | all | Sergey Levine: Will We Unlock General-Purpose Robotics in 2027? | 
+p84b0d604 | all | Vehicles: Experiments in Synthetic Psychology | 
+p4762bbc9 | all | The Heart and the Chip: Our Bright Future with Robots | 
+p1b942ec5 | all | R.U.R. (Rossum’s Universal Robots) | 
 p8b07ed23 | l1,l2,l3 | Explaining AI | l1 = Lesson 1: One page for a busy reader: the answer first; l2 = Lesson 2: Being honest about what you do not know without losing the room; l3 = Lesson 3: A briefing with hard questions, in voice
 p7fe91ef7 | all | Submit a workshop paper | 
-p57c6f6c7 | p1,p2,b3,b4,b5,k6,k7 | Safety tool | p1 = Ask three people who might use it what they do today; p2 = Write one page: what it does, what it will not do, and how you will know it works; b3 = Split the work among several agents, each piece with its own tests; b4 = Run the tests, a security check and a separate review on every change; b5 = Get someone else to install it from the README alone, and fix what stops them; k6 = Release version 1 and tell the people who would use it; k7 = Answer every issue for six months, and release at least two updates
-p8634d6e1 | all | Enter one Gray Swan Arena red-teaming competition | 
 p99ec299e | big,q,talk | Exam: Fellowship and first paper | big = The big picture: how everything in this stage connects; q = The exam: questions across the stage, no help; talk = Give the talk for your workshop paper and answer hard questions
-pd35f30dc | all | Google Cloud Professional Agentic Architect certification | 
-pe6849803 | a1,a2,a3,a4,a5 | CS336 | a1 = Assignment 1, Basics: a tokenizer, a transformer and a training loop; a2 = Assignment 2, Systems: make training fast on GPUs; a3 = Assignment 3, Scaling: predict how a bigger model will do (its last step needs a Stanford-only service, so stop there); a4 = Assignment 4, Data: turn raw web pages into training text; a5 = Assignment 5, Alignment: train the model to reason and follow instructions
 pefa1cc6c | all | Reinforcement Learning: An Introduction | 
 p091463b0 | l1,l2,l3,l4 | Theories of intelligence | l1 = Lesson 1: What a theory of intelligence has to explain; l2 = Lesson 2: Symbols, connections and probability; l3 = Lesson 3: Prediction, compression and bodies; l4 = Lesson 4: Today’s models against each theory, and your own position, defended aloud
 p06af2895 | all | The Coming Technological Singularity: How to Survive in the Post-Human Era | 
 p269583de | all | Speculations Concerning the First Ultraintelligent Machine | 
 pc2bc838f | all | The Basic AI Drives | 
 pd0541748 | all | The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents | 
-p2f2b477e | all | Corrigibility | 
-pb7cb8e85 | all | Optimal Policies Tend to Seek Power | 
-pe483c6a5 | all | Embedded Agency | 
 pb240d004 | all | If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All | 
 p2af7d272 | all | Superforecasting: The Art and Science of Prediction | 
 p4bab299a | all | Gödel, Escher, Bach: An Eternal Golden Braid | 
@@ -334,20 +343,18 @@ pa025bf3a | all | “Surely You’re Joking, Mr. Feynman!”: Adventures of a Cu
 p6ec12bb4 | all | Facing Up to the Problem of Consciousness | 
 p85e6dac0 | all | The AI Mirror: How to Reclaim Our Humanity in an Age of Machine Thinking | 
 p6a6eaaa4 | all | Reasons and Persons | 
+pe2deab37 | all | The Thinking Machine: Jensen Huang, Nvidia, and the World’s Most Coveted Microchip | 
+p51a7a63b | all | The Experience Machine: How Our Minds Predict and Shape Reality | 
+pbe367f01 | all | What Computers Still Can’t Do: A Critique of Artificial Reason | 
+p8c8bb90c | all | Thinking in Systems: A Primer | 
+p637159b1 | all | The Hardware Lottery | 
+pfa47f794 | all | Klara and the Sun | 
 pbfbe94ef | all | Intriguing Properties of Neural Networks | 
 pf179a9be | all | Explaining and Harnessing Adversarial Examples | 
-p08df9b0b | all | Towards Deep Learning Models Resistant to Adversarial Attacks | 
-pe7dadb57 | all | Extracting Training Data from Large Language Models | 
-p6f68ceb2 | all | Universal and Transferable Adversarial Attacks on Aligned Language Models | 
 p83b0c5dc | all | Not What You’ve Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection | 
-p85ed5ed6 | all | Jailbroken: How Does LLM Safety Training Fail? | 
-p3cf10c43 | all | On Evaluating Adversarial Robustness | 
-p2342f40c | all | Many-shot Jailbreaking | 
 p9ea49aa8 | all | NIST AI Risk Management Framework | 
 p9529ac8b | all | EU AI Act: what it requires and of whom | 
 p6e41adba | l1,l2,l3 | Economics of AI | l1 = Lesson 1: Tasks, not jobs: how automation changes work; l2 = Lesson 2: Why productivity lags behind the technology; l3 = Lesson 3: Who captures the gains: chips, models, apps, workers
-p9359d7b3 | all | Google Cloud Professional Machine Learning Engineer | 
-p15ed378d | all | IAPP AI Governance Professional (AIGP) | 
 pedbe0b96 | all | Compute Trends Across Three Eras of Machine Learning | 
 p4445eef9 | all | Computing Power and the Governance of Artificial Intelligence | 
 p37f7b0e1 | all | Frontier AI Regulation: Managing Emerging Risks to Public Safety | 
@@ -359,3 +366,38 @@ pdba46327 | all | Managing Extreme AI Risks Amid Rapid Progress |
 p34d210e6 | all | Multi-Agent Risks from Advanced AI | 
 p0bb3080f | all | Chip War: The Fight for the World’s Most Critical Technology | 
 pbfd3d07d | all | GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models | 
+p57c6f6c7 | p1,p2,b3,b4,b5,k6,k7 | Safety tool | p1 = Ask three people who might use it what they do today; p2 = Write one page: what it does, what it will not do, and how you will know it works; b3 = Split the work among several agents, each piece with its own tests; b4 = Run the tests, a security check and a separate review on every change; b5 = Get someone else to install it from the README alone, and fix what stops them; k6 = Release version 1 and tell the people who would use it; k7 = Answer every issue for six months, and release at least two updates
+p8634d6e1 | all | Enter one Gray Swan Arena red-teaming competition | 
+pd35f30dc | all | Google Cloud Professional Agentic Architect certification | 
+pe6849803 | a1,a2,a3,a4,a5 | CS336 | a1 = Assignment 1, Basics: a tokenizer, a transformer and a training loop; a2 = Assignment 2, Systems: make training fast on GPUs; a3 = Assignment 3, Scaling: predict how a bigger model will do (its last step needs a Stanford-only service, so stop there); a4 = Assignment 4, Data: turn raw web pages into training text; a5 = Assignment 5, Alignment: train the model to reason and follow instructions
+pdd5f158e | all | Run open models fast: vLLM, GPU memory and quantization | 
+pce3b952e | all | How to Scale Your Model: A Systems View of LLMs on TPUs | 
+p9588d5a6 | l1,l2,l3 | Modern Robotics | l1 = Course 1: Foundations of Robot Motion; l2 = Course 2: Robot Kinematics; l3 = Course 3: Robot Dynamics
+p69e87cbe | l1,l2,l3,l4,l5,l6 | C++ | l1 = Lesson 1: What C++ adds to the C you know; l2 = Lesson 2: Classes, and who owns the memory; l3 = Lesson 3: The standard library: vectors, maps and strings; l4 = Lesson 4: Templates, just enough to read them; l5 = Lesson 5: Building a real project with CMake and tests; l6 = Lesson 6: Read and change a small robot controller
+pdf73830c | l1,l2,l3,l4,l5,l6 | JEPA project | l1 = Run Meta’s EB-JEPA example for planning, unchanged, and match its result; l2 = Draw what it does: encoder, predictor, planner; l3 = Save the model at ten points in training; l4 = At each point measure two things: how well it predicts, and how often its plans succeed; l5 = Plot one against the other, with error bars, and say what you see; l6 = Publish the code and a short write-up, compared with Cheung and Zhang 2026
+pdad97f73 | l1,l2,l3,l4,l5,l6 | Robot model project | l1 = Choose a small open model in LeRobot, such as SmolVLA; l2 = Reuse your robot arm task and its test, unchanged; l3 = Fine-tune it on the same demonstrations; l4 = Compare it with your earlier policy: success, speed, and what each fails at; l5 = Try an instruction it was not trained on, and an unsafe one; l6 = Publish the comparison
+p2f2b477e | all | Corrigibility | 
+pb7cb8e85 | all | Optimal Policies Tend to Seek Power | 
+pe483c6a5 | all | Embedded Agency | 
+pc59741b3 | all | Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications | 
+p6dc9a1e2 | all | The Soul of a New Machine | 
+p39a68e96 | all | Reflections on Trusting Trust | 
+pf4d26b9c | all | ZeRO: Memory Optimizations Toward Training Trillion Parameter Models | 
+p0bb6d32d | all | Efficient Memory Management for Large Language Model Serving with PagedAttention | 
+p8a83fec7 | all | Diffusion Policy: Visuomotor Policy Learning via Action Diffusion | 
+p25a4140e | all | OpenVLA: An Open-Source Vision-Language-Action Model | 
+p414172e1 | all | π0: A Vision-Language-Action Flow Model for General Robot Control | 
+pbfe762f9 | all | Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World | 
+p1040f866 | all | What Drives Success in Physical Planning with Joint-Embedding Predictive World Models? | 
+p7646edc1 | all | One-Step Prediction Fidelity Is a Poor Proxy for Planning Performance in JEPA World Models | 
+p9814c8a0 | all | Can AI Perceive Physical Danger and Intervene? | 
+pe6632c81 | all | The New Breed: What Our History with Animals Reveals about Our Future with Robots | 
+p178c53a3 | all | Fast, Cheap & Out of Control | 
+p08df9b0b | all | Towards Deep Learning Models Resistant to Adversarial Attacks | 
+pe7dadb57 | all | Extracting Training Data from Large Language Models | 
+p6f68ceb2 | all | Universal and Transferable Adversarial Attacks on Aligned Language Models | 
+p85ed5ed6 | all | Jailbroken: How Does LLM Safety Training Fail? | 
+p3cf10c43 | all | On Evaluating Adversarial Robustness | 
+p2342f40c | all | Many-shot Jailbreaking | 
+p9359d7b3 | all | Google Cloud Professional Machine Learning Engineer | 
+p15ed378d | all | IAPP AI Governance Professional (AIGP) | 
