@@ -1,0 +1,452 @@
+# step code | kind of lesson (Live Lesson Standard, sections 3a and 11a) | step
+p11364dd6 | fiu: code | COP 3337 Computer Programming II
+pa873943c | fiu: math | STA 3033 Probability and Statistics for Computer Science
+p1f63c679 | fiu: system | CDA 3102 Computer Architecture
+p5d77c09b | fiu: math | PHY 2048 Physics with Calculus I and lab
+pa0f5f321 | code | CS50's Introduction to Programming with Python
+p807e761a | code | The Missing Semester of Your CS Education (MIT)
+pda2f5426 | math | 3Blue1Brown: Essence of Linear Algebra
+p5ad3849e | fiu: math | COT 3510 Applied Linear Structures
+pe0ac40bc | fiu: code | COP 3530 Data Structures
+pb1faa017 | fiu: code | COP 4338 Systems Programming
+p5495a634 | fiu: agents+research | CEN 4010 Software Engineering I
+p1f0f6fc0 | career | Advising: settle the open degree questions
+p458c8c89 | career | Talk to Hadi Amini about research in his lab
+p40bf2f8c | timed | Timed Python practice, twice a week
+pa000fece | agents | Claude Code 101 (Anthropic Academy)
+p7e1e08bf | code+agents | The Missing Semester, part 2: debugging, shipping and agentic coding (MIT)
+paa0251c5 | code | GitHub Actions: tests that run by themselves
+p548e82d8 | agents | Spec-Driven Development with Coding Agents (DeepLearning.AI)
+p93bd64a5 | code+agents | MIT 6.102 Software Construction: testing, code review and specifications
+pb0c7feba | read: code book | Grokking Machine Learning, Luis Serrano
+ped2af6a4 | math | MIT 18.06SC Linear Algebra, Gilbert Strang (OpenCourseWare)
+p2ae104f5 | read: code book | Python for Data Analysis, Wes McKinney
+p400b1083 | math | Reading math like a language
+p4c10ba0c | research | How to read a research paper
+p234dbcd6 | project: he writes the code | Publish your electricity-use model
+p1d269360 | project: he writes the text | Write-up 1: explain your model in plain words
+pabce32a1 | project: AI writes the code | Build a page for your electricity model
+p4d00f95a | math+research | Statistics for experiments: error bars, sample size and fair comparisons
+p6faeb368 | project: he writes the code | A first small evaluation of a language model, built in Inspect
+pc964ae01 | read: theory | Miller (2024), Adding Error Bars to Evals
+pdf6704bd | career | Join one AI safety reading group or community and show up monthly
+p69775e8f | ideas | BlueDot Impact: AGI Strategy course
+p29adab45 | exam | Exam: Python and classical machine learning
+p7cd7aaf9 | read: argument | Feynman (1974), Cargo Cult Science
+pf54fb4e2 | read: story | I, Robot, Isaac Asimov
+pd67f8299 | read: argument | Turing (1950), Computing Machinery and Intelligence
+pe4b58f69 | read: argument | McCarthy, Minsky, Rochester and Shannon (1955), A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence
+p0513955c | read: argument | Wiener (1960), Some Moral and Technical Consequences of Automation
+p62e085e8 | read: history | Why Machines Learn, Anil Ananthaswamy
+pa500868d | read: argument | The Alignment Problem, Brian Christian
+p1faf51f0 | read: argument | Breiman (2001), Statistical Modeling: The Two Cultures
+p521db52e | read: argument | Amodei et al. (2016), Concrete Problems in AI Safety
+p93ee89b2 | read: results | Rosenblatt (1958), The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain
+p527313d4 | read: results | Samuel (1959), Some Studies in Machine Learning Using the Game of Checkers
+pc1d7d2ad | read: argument | Domingos (2012), A Few Useful Things to Know About Machine Learning
+p40f1f01e | read: theory | Ioannidis (2005), Why Most Published Research Findings Are False
+p83a570b7 | read: argument | Mitchell et al. (2019), Model Cards for Model Reporting
+p6d56fdbf | read: argument | The Mind's I, Douglas Hofstadter and Daniel Dennett (editors)
+p92bba093 | read: argument | Box (1976), Science and Statistics
+p6635b6b3 | read: argument | Sculley et al. (2015), Hidden Technical Debt in Machine Learning Systems
+p19bfbec1 | read: argument | Newell and Simon (1976), Computer Science as Empirical Inquiry: Symbols and Search
+p4ccee043 | read: argument | Mitchell (2021), Why AI Is Harder Than We Think
+pb6455f3c | read: argument | Kokotajlo et al. (2025), AI 2027
+pc757d706 | read: argument | Hamming (1986), You and Your Research
+p13a64d7e | read: lecture | Karpathy (2025), Deep Dive into LLMs like ChatGPT
+p78bd1de3 | read: story | AlphaGo (2017 film)
+pb78ba655 | read: argument | Amodei (2024), Machines of Loving Grace
+p8717d7d5 | read: argument | Narayanan and Kapoor (2025), AI as Normal Technology
+p33a8e0cc | read: theory | McCulloch and Pitts (1943), A Logical Calculus of the Ideas Immanent in Nervous Activity
+p387b7096 | read: argument | Minsky (1961), Steps Toward Artificial Intelligence
+p66aebf28 | none | Done when: a model you built is public on GitHub with a write-up, and you write Python without looking up the basics
+p36b60640 | fiu: system | CNT 4713 Net-centric Computing
+pbeee1bd5 | fiu: code | COP 4555 Principles of Programming Languages
+paac3d680 | fiu: system | COP 4610 Operating Systems Principles
+p8249ab0e | fiu: model | CAP 5602 Introduction to Artificial Intelligence
+p8bfa207e | agents | Claude Code: A Highly Agentic Coding Assistant (DeepLearning.AI with Anthropic)
+pf51d2a31 | agents | Agent Skills with Anthropic (DeepLearning.AI)
+pe8aef565 | code | CS50’s Introduction to Databases with SQL, weeks 0 to 2
+paf6ee793 | project: AI writes the code | Rule-based tests for your electricity page (Hypothesis)
+pa54a57af | math | Gradients with vectors and matrices
+pedd60d46 | math | From probability to loss functions
+p75e8be1f | model | 3Blue1Brown: Neural Networks
+pe854991e | project: he writes the code | A neural network in NumPy that reads handwritten digits
+pc4656908 | model | Tensors and shapes in NumPy and PyTorch
+p18de75c6 | code | Reading code you did not write
+p3d8c6be5 | model | Andrej Karpathy: Neural Networks, Zero to Hero
+p2000cfbf | read: code book | Hands-On Machine Learning with Scikit-Learn and PyTorch, Aurélien Géron
+pba0bd570 | model | CS50's Introduction to Artificial Intelligence with Python (CS50 AI)
+p066dde80 | model | Hugging Face: AI Agents Course
+pbed79b67 | read: technical book | A Philosophy of Software Design, John Ousterhout
+p6cc2b798 | read: theory | Cybenko (1989), Approximation by Superpositions of a Sigmoidal Function
+p6804abb2 | read: results | Bengio, Ducharme, Vincent and Jauvin (2003), A Neural Probabilistic Language Model
+p183df69f | read: results | Glorot and Bengio (2010), Understanding the Difficulty of Training Deep Feedforward Neural Networks
+p212202f0 | read: argument | Theory and Reality, Peter Godfrey-Smith
+pdd7731e3 | read: story | Exhalation, Ted Chiang
+pb073c54f | read: argument | Human Compatible, Stuart Russell
+p9a0f1e06 | read: history | The Infinity Machine, Sebastian Mallaby
+p9219ae0f | read: story | The Thinking Game (2024 film)
+pa9b76bca | read: argument | Science Fictions, Stuart Ritchie
+pdf4b747d | read: argument | Aschenbrenner (2024), Situational Awareness
+p72850239 | read: argument | The Laws of Thought, Tom Griffiths
+p0e3adc85 | read: argument | Andrej Karpathy on why AGI is a decade away (Dwarkesh Podcast)
+p70ca68fd | read: story | 2001: A Space Odyssey (1968 film)
+p7ffb2acf | read: argument | An Enquiry Concerning Human Understanding, David Hume
+pd4624245 | fiu: project | CIS 3950 Capstone I
+pef7594a6 | fiu: system | CEN 4083 Cloud Computing
+p002c4272 | fiu: model | CAP 5610 Introduction to Machine Learning
+pffba6243 | fiu: research+code | CAP 5768 Introduction to Data Science
+p402a8c79 | code | Docker basics: run code in a sealed box
+pec1edf83 | math | SVD and PCA: the main directions in data
+p13f3edfe | read: math book | Information Theory: A Tutorial Introduction, James V. Stone
+pe3f9c20c | read: math book | Understanding Deep Learning, Simon Prince
+pf4e690bd | project: he writes the code | ARENA curriculum: Fundamentals chapter
+pbd66ed48 | system | Numbers inside a computer: why training breaks
+p33a43ac2 | model | Finding what is wrong with a training run
+p0be144b6 | system | Estimating on paper: size, memory, time and cost
+p49826892 | project: he writes the code | Train a ResNet on CIFAR-10 on a rented GPU
+p4543756a | model | Evaluating AI Agents (DeepLearning.AI)
+p138b3c7c | research | Designing an experiment
+pc47a777d | project: he writes the key parts, AI the supporting code | Coding agents that cheat, part 1: repeat a published result
+p697388e6 | research | Reading AI trends and forecasts
+p5ce25516 | system | AI hardware and the chip supply chain
+pcb9b499e | ideas | BlueDot Impact: Technical AI Safety course
+p1d26ea6a | career | Apply to 80,000 Hours career advising
+p16f462f6 | ideas | Fairness: when a model treats groups differently
+pd0a8e18e | read: argument | Introduction to AI Safety, Ethics, and Society, Dan Hendrycks
+pf7e78ab8 | career | Apply to SPAR for the spring 2028 round
+p2c16ae60 | exam | Exam: Deep learning from scratch
+p98ad5349 | cert | Google Cloud Associate Cloud Engineer certification
+p1f756de6 | read: results | Rumelhart, Hinton and Williams (1986), Learning Representations by Back-Propagating Errors
+p93c8b768 | read: survey | LeCun, Bengio and Hinton (2015), Deep Learning
+pe9a53cf3 | read: results | Krizhevsky, Sutskever and Hinton (2012), ImageNet Classification with Deep CNNs (AlexNet)
+pcafec08d | read: results | Srivastava et al. (2014), Dropout
+p889267fc | read: results | Kingma and Ba (2014), Adam
+pe0a530eb | read: results | Ioffe and Szegedy (2015), Batch Normalization
+pe9ce731b | read: results | He et al. (2015), Deep Residual Learning (ResNet)
+p537d9282 | read: results | Zhang et al. (2016), Understanding Deep Learning Requires Rethinking Generalization
+pe3e0f42f | read: results | Mikolov et al. (2013), Efficient Estimation of Word Representations (word2vec)
+pb925f05b | read: results | Bahdanau, Cho and Bengio (2014), Neural Machine Translation by Jointly Learning to Align and Translate
+pc2a80cb1 | read: results | Vaswani et al. (2017), Attention Is All You Need
+p53a83661 | read: results | Belkin, Hsu, Ma and Mandal (2019), Reconciling Modern Machine-Learning Practice and the Classical Bias-Variance Trade-off
+p444a9dfc | read: results | Power et al. (2022), Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets
+p9ff0dde7 | read: theory | Shannon (1948), A Mathematical Theory of Communication
+pee31d29d | read: history | A Mind at Play, Jimmy Soni and Rob Goodman
+pe4c6c4aa | read: argument | Models of the Mind, Grace Lindsay
+pe82aa4e2 | read: results | LeCun et al. (1998), Gradient-Based Learning Applied to Document Recognition
+pe939cd5f | read: results | Hochreiter and Schmidhuber (1997), Long Short-Term Memory
+p9bd595f8 | read: history | Genius Makers, Cade Metz
+p8223a332 | read: results | Dosovitskiy et al. (2020), An Image Is Worth 16x16 Words (ViT)
+pd562fef2 | read: theory | EleutherAI (2023), Transformer Math 101
+p32e3a4f1 | read: results | Zhong, Raghunathan and Carlini (2025), ImpossibleBench
+p919cb3a6 | read: argument | Anthropic (2026), Demystifying Evals for AI Agents
+p94b0d75c | read: argument | Rajasekaran et al. (2025), Effective Context Engineering for AI Agents
+p1821c749 | read: argument | Ngo, Chan and Mindermann (2022), The Alignment Problem from a Deep Learning Perspective
+pc18b6882 | read: argument | Hendrycks et al. (2021), Unsolved Problems in ML Safety
+pc5dbd2e5 | read: argument | Christiano (2019), What Failure Looks Like
+pd539cb01 | read: results | Shah et al. (2022), Goal Misgeneralization: Why Correct Specifications Aren’t Enough for Correct Goals
+pa8ba1f05 | read: argument | Carlsmith (2022), Is Power-Seeking AI an Existential Risk?
+p29575f93 | read: survey | Zhu et al. (2025), Establishing Best Practices for Building Rigorous Agentic Benchmarks
+p5b79c6e8 | read: results | MacDiarmid et al. (2025), Natural Emergent Misalignment from Reward Hacking in Production RL
+p5bd12e6c | read: results | Buolamwini and Gebru (2018), Gender Shades
+p306da6d4 | none | Done when: you can train a network you wrote yourself and explain every line, and explain the main open problems in AI safety
+p7a597c63 | read: code book | Build a Large Language Model (From Scratch), Sebastian Raschka
+pd7cc718f | project: he writes the code | Publish a GPT built from scratch
+pe1073fe2 | model | World models, JEPA and planning
+p79bb74c9 | project: he writes the code | A tiny coding agent, written by hand
+p7c612501 | code+agents | Stanford CS146S, The Modern Software Developer: agents, code review and security
+p63384ce2 | read: argument | Schluntz and Zhang (2024), Building Effective Agents
+p2d939a8f | read: results | Sennrich, Haddow and Birch (2016), Neural Machine Translation of Rare Words with Subword Units
+p375fe4d6 | read: results | Radford et al. (2018), Improving Language Understanding by Generative Pre-Training
+p607c6999 | read: argument | Weizenbaum (1966), ELIZA: A Computer Program for the Study of Natural Language Communication Between Man and Machine
+p64042938 | read: results | Holtzman et al. (2019), The Curious Case of Neural Text Degeneration
+pf2f9373a | read: story | All Systems Red, Martha Wells
+pa67dd888 | read: story | Her (2013 film)
+p3bb099b9 | read: lecture | LeCun, Energy-Based Models and Joint Embeddings (NYU lectures, 2021)
+p6e9baf9b | read: argument | The Nature of Explanation, Kenneth Craik: chapter 5
+p4e057fa3 | fiu: project | CIS 4951 Capstone II
+peeac5f6e | fiu: research+code | CAP 5771 Principles of Data Mining
+pdcc3b9e0 | fiu: model | CAP 6619 Advanced Machine Learning
+p4177ceba | fiu: math | STA 6244 Data Analysis I
+p50addf4e | code+agents | GitHub Secure Code Game: attack an AI agent
+pbddbd886 | agents | Introduction to Subagents (Anthropic Academy)
+p252dafad | research | Reading AI transcripts for patterns
+pa4d4ace4 | agents | AI agents as your research assistants
+pc55af033 | project: he writes the key parts, AI the supporting code | Coding agents that cheat, part 2: which checks catch a false “done”?
+p911d6a29 | research | Neel Nanda: How to Become a Mechanistic Interpretability Researcher
+p28d41479 | research | Cause and effect in experiments
+pa6373bf5 | project: he writes the code | ARENA curriculum: Transformer Interpretability chapter
+pc11b7840 | project: he writes the code | Replicate one result from Toy Models of Superposition
+p2e5575f7 | research | Writing up research and making clear charts
+p7c470b5d | research | Training data: where it comes from and how it goes wrong
+p1ed4524c | project: he writes the code | One interpretability project: linear probes on an open model
+pedd15f0a | project: outside program | One Apart Research weekend sprint
+p3fa73e31 | project: outside program | SPAR research project
+p9481436a | research | Research taste: choosing what is worth doing
+pee885101 | career | Get one piece of real AI experience
+p880b794f | career | Choose the 2028 flagship topic (the IDC 6940 capstone)
+p610da775 | career | Fellowship readiness plan
+pc07f06e2 | exam | Exam: Transformers and interpretability
+p2bec14b7 | cert | PyTorch Certified Associate (PTCA)
+pfc04a62c | read: results | Cooper Stickland et al. (2025), Async Control
+pcfae1599 | read: argument | Anthropic: Recommendations for Technical AI Safety Research Directions
+p2b85f78d | read: argument | Perez (2024), Tips for Empirical Alignment Research
+p53a57ee9 | read: survey | Shallow Review of Technical AI Safety, 2026
+p787bb0a0 | read: argument | The Elements of Moral Philosophy, James Rachels and Stuart Rachels
+p245e1e45 | read: argument | Olah (2021), Research Taste Exercises
+pa009e8f8 | read: argument | Nanda (2025), Understanding and Cultivating Research Taste
+p55cc5eeb | read: argument | UK AI Security Institute, A Pipeline for Transcript Analysis Using Inspect Scout
+pe474c5cd | read: results | Devlin et al. (2018), BERT
+p36ff96af | read: results | Radford et al. (2019), Language Models are Unsupervised Multitask Learners (GPT-2)
+pe4c27d1e | read: results | Brown et al. (2020), Language Models are Few-Shot Learners (GPT-3)
+pea3dde80 | read: results | Kaplan et al. (2020), Scaling Laws for Neural Language Models
+p88a90dc5 | read: results | Hoffmann et al. (2022), Training Compute-Optimal Large Language Models (Chinchilla)
+p64f0abb2 | read: results | Hu et al. (2021), LoRA
+p1ec68208 | read: results | Wei et al. (2022), Chain-of-Thought Prompting
+p1c146217 | read: results | Yao et al. (2022), ReAct
+pb23fdbfb | read: results | Wei et al. (2022), Emergent Abilities of Large Language Models
+pa1e733ca | read: results | Schaeffer, Miranda and Koyejo (2023), Are Emergent Abilities of Large Language Models a Mirage?
+p8151a559 | read: technical book | AI Engineering, Chip Huyen
+p2cb60c28 | read: theory | Ho, Jain and Abbeel (2020), Denoising Diffusion Probabilistic Models
+pa8d5681f | read: results | Radford et al. (2021), CLIP
+p7ee418ad | read: results | Delétang et al. (2023), Language Modeling Is Compression
+p0abe8149 | read: theory | Kingma and Welling (2013), Auto-Encoding Variational Bayes (VAE)
+p8546c1b3 | read: results | Goodfellow et al. (2014), Generative Adversarial Networks
+pe7f84c6d | read: results | Lewis et al. (2020), Retrieval-Augmented Generation
+pf39dc956 | read: argument | Mahowald et al. (2023), Dissociating Language and Thought in Large Language Models
+p722038dc | read: argument | Philosophical Investigations, Ludwig Wittgenstein: sections 1 to 133
+p9d86cc50 | read: argument | Bender et al. (2021), On the Dangers of Stochastic Parrots
+p5cfae1d8 | read: results | Shazeer et al. (2017), Outrageously Large Neural Networks (mixture of experts)
+p5f5ade09 | read: survey | DeepSeek-AI (2024), DeepSeek-V3 Technical Report
+p74048dfe | read: argument | Anderson (1972), More Is Different
+p4d979583 | read: results | Olah et al. (2020), Zoom In: An Introduction to Circuits
+pf63f03bd | read: theory | Elhage et al. (2021), A Mathematical Framework for Transformer Circuits
+p3c8a2e6d | read: results | Elhage et al. (2022), Toy Models of Superposition
+p508f7561 | read: results | Bricken et al. (2023), Towards Monosemanticity
+p436ad81d | read: results | Templeton et al. (2024), Scaling Monosemanticity
+p3fa0c36c | read: results | Lindsey et al. (2025), On the Biology of a Large Language Model
+p222c018a | read: results | Alain and Bengio (2016), Understanding Intermediate Layers Using Linear Classifier Probes
+p4d44af30 | read: survey | Belinkov (2022), Probing Classifiers: Promises, Shortcomings, and Advances
+pe473ce26 | read: results | Olsson et al. (2022), In-context Learning and Induction Heads
+p0f5e4b96 | read: results | Wang et al. (2022), Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small
+p8c2f80e8 | read: results | Nanda et al. (2023), Progress Measures for Grokking via Mechanistic Interpretability
+p49e9553c | read: results | Burns, Ye, Klein and Steinhardt (2022), Discovering Latent Knowledge in Language Models Without Supervision
+p337a5c45 | read: argument | Shanahan (2022), Talking About Large Language Models
+p9c657ece | read: argument | Chalmers (2023), Could a Large Language Model Be Conscious?
+pee10d525 | read: results | Meng, Bau, Andonian and Belinkov (2022), Locating and Editing Factual Associations in GPT
+p282db2be | read: results | Marks and Tegmark (2023), The Geometry of Truth
+p5e567e57 | read: results | Zou et al. (2023), Representation Engineering: A Top-Down Approach to AI Transparency
+pc13573fc | read: argument | Hassabis et al. (2017), Neuroscience-Inspired Artificial Intelligence
+p8ecce65f | read: argument | Nanda et al. (2025), A Pragmatic Vision for Interpretability
+p6aafeb66 | read: results | Korznikov et al. (2026), Sanity Checks for Sparse Autoencoders
+pd90866c2 | read: argument | Neel Nanda on the race to read AI minds (80,000 Hours podcast)
+p8f87d895 | read: argument | A Brief History of Intelligence, Max Bennett
+p4ac349d8 | read: argument | Long, Sebo et al. (2024), Taking AI Welfare Seriously
+pe71a684e | none | Done when: you can train a small transformer you wrote and explain every line, two write-ups are public, and you have picked evaluations or interpretability
+p83fb471f | fiu: model | CAP 5640 Natural Language Processing
+p30168536 | fiu: math | CAP 5507 Game Theory (or CAP 5109)
+pc9349985 | fiu: project | IDC 6940 Capstone, part 1, as a safety project
+p948f2cc4 | project: he writes the code | ARENA curriculum: LLM Evaluations chapter
+p7a9a01c0 | research | Threat modeling: how could this safety measure fail?
+pf64b95f5 | ideas | How children and animals learn, and what AI lacks
+pa1515053 | project: he writes the key parts, AI the supporting code | Flagship, part 1: an evaluation, a monitor and a probe on the same transcripts
+pf9fcf3c5 | read: code book | Grokking Deep Reinforcement Learning, Miguel Morales
+pe8bd530c | career | Resume with projects and research at the top
+pc66233e8 | career | Apply to MATS for the winter 2029 cohort
+p0febf21c | read: argument | The Strategy of Conflict, Thomas Schelling
+p2d28a275 | read: argument | Shevlane et al. (2023), Model Evaluation for Extreme Risks
+p3d686726 | read: results | Phuong et al. (2024), Evaluating Frontier Models for Dangerous Capabilities
+p29dcdbf3 | read: results | Kwa et al., METR (2025), Measuring AI Ability to Complete Long Tasks
+pb1c19005 | read: argument | Clymer et al. (2024), Safety Cases
+pee38d7eb | read: argument | Safety frameworks from Anthropic, OpenAI and Google DeepMind (current versions)
+p87194376 | read: results | Hendrycks et al. (2020), Measuring Massive Multitask Language Understanding
+pa34ca8db | read: results | Perez et al. (2022), Discovering Language Model Behaviors with Model-Written Evaluations
+p05df5162 | read: results | Ganguli et al. (2022), Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned
+p6b8200a2 | read: results | Zheng et al. (2023), Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+p7d487e95 | read: argument | Inventing Temperature, Hasok Chang
+p38de8d49 | read: results | Perez et al. (2022), Red Teaming Language Models with Language Models
+pad47075c | read: results | Kadavath et al. (2022), Language Models (Mostly) Know What They Know
+p0a93af37 | read: story | Blindsight, Peter Watts
+p89f8094e | read: argument | Chollet (2019), On the Measure of Intelligence
+p7f20212e | read: results | Bean et al. (2025), Measuring What Matters: Construct Validity in LLM Benchmarks
+p38c1f993 | read: results | Needham et al. (2025), Large Language Models Often Know When They Are Being Evaluated
+pe3e8aa31 | read: argument | Aranguri and Bloom (2026), Verbalized Eval Awareness Inflates Measured Safety
+p6998bf79 | read: argument | Beth Barnes on the most important graph in AI (80,000 Hours podcast)
+p041653d1 | read: technical book | Engineering a Safer World, Nancy Leveson: chapters 1 to 4
+p9a18bc96 | read: history | The Man from the Future, Ananyo Bhattacharya
+p9df8e576 | read: theory | Legg and Hutter (2007), Universal Intelligence
+pfdf5c663 | read: argument | Morris et al. (2023), Levels of AGI
+pcb4e82aa | read: argument | Hendrycks et al. (2025), A Definition of AGI
+pe346b6f5 | read: argument | Lake et al. (2017), Building Machines That Learn and Think Like People
+p6d5d806a | read: story | Ex Machina (2014 film)
+p27a44f78 | read: results | Tversky and Kahneman (1974), Judgment under Uncertainty
+p0c8c81f1 | read: results | Christiano et al. (2017), Deep Reinforcement Learning from Human Preferences
+p36ff562c | read: results | Ouyang et al. (2022), Training Language Models to Follow Instructions with Human Feedback (InstructGPT)
+p0727218b | read: results | Bai et al. (2022), Constitutional AI
+pbef11015 | read: results | Rafailov et al. (2023), Direct Preference Optimization
+pf6199bae | read: results | Gao, Schulman and Hilton (2022), Scaling Laws for Reward Model Overoptimization
+p08416ae9 | read: survey | Casper et al. (2023), Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback
+p079ef8b2 | read: results | Sharma et al. (2023), Towards Understanding Sycophancy in Language Models
+p9eba60cf | read: argument | Gabriel (2020), Artificial Intelligence, Values, and Alignment
+pff2f12ab | read: argument | Hubinger et al. (2019), Risks from Learned Optimization
+pfbfb1e4e | read: results | Burns et al. (2023), Weak-to-Strong Generalization
+p5232403a | read: results | Greenblatt et al. (2023), AI Control
+p48bcfdb3 | read: results | Hubinger et al. (2024), Sleeper Agents
+pc9946fd1 | read: results | Meinke et al. (2024), Frontier Models are Capable of In-Context Scheming
+p2a14c1a5 | read: results | Greenblatt et al. (2024), Alignment Faking in Large Language Models
+pa5bc56b8 | read: argument | Irving, Christiano and Amodei (2018), AI Safety via Debate
+p3d9164c0 | read: results | Turpin et al. (2023), Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting
+p23b2ac82 | read: results | Baker et al. (2025), Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation
+p57b2dab7 | read: argument | Korbak et al. (2025), Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety
+p12537bd2 | read: results | Bowman et al. (2022), Measuring Progress on Scalable Oversight for Large Language Models
+p88cea490 | read: results | Lanham et al. (2023), Measuring Faithfulness in Chain-of-Thought Reasoning
+p7d2db82b | read: argument | Greenblatt and Shlegeris (2024), The Case for Ensuring That Powerful AIs Are Controlled
+p09f6f31f | read: argument | Carlsmith (2023), Scheming AIs: the summary
+p0cb0a1e2 | read: results | Betley et al. (2025), Emergent Misalignment
+pcdda7c1a | read: results | Marks et al. (2025), Auditing Language Models for Hidden Objectives
+p3acf0261 | read: results | Kutasov et al. (2025), SHADE-Arena
+p5b24d4d9 | read: results | Shenoy et al. (2026), Auditors Struggle to Catch Sabotage
+p5fe48361 | read: argument | Buck Shlegeris on controlling AI that wants to take over (80,000 Hours podcast)
+p3f215928 | fiu: model | EEL 5813 Neural Networks (or a substitute)
+p5aa67172 | fiu: project | IDC 6940 Capstone, part 2: results and write-up
+p6212f2f4 | project: he writes the key parts, AI the supporting code | Flagship, part 2: results, write-up and a workshop submission
+p47719710 | project: he writes the code | Contribute to an open-source machine learning library
+pfa5e6713 | project: he writes the code | ARENA curriculum: Reinforcement Learning chapter
+p66d53dab | system | Splitting a model across many GPUs
+p6da40468 | read: technical book | Designing Data-Intensive Applications, Martin Kleppmann and Chris Riccomini
+pd95482af | timed | Interview practice: coding, machine learning fundamentals, system design
+pae7f87cc | career | Apply to the Anthropic Fellows Program
+pa12081e7 | career | Apply directly to AI roles: a first round
+paeb9b1c9 | ideas | The big AI debates, both sides
+pf9ecb6ed | exam | Exam: Evaluations and research engineering
+p3c72fabf | model | How robots move and learn
+pdb9577d4 | project: he writes the code | Train a simulated robot arm
+pf73569e4 | ideas | AI for science: AlphaFold and after
+pb8f04074 | project: he writes the code | Fine-tune an open model with LoRA
+pbe4ee587 | project: he writes the key parts, AI the supporting code | A retrieval and tool-using application with its own evaluation set
+pd363c061 | career | Choose your direction
+p2c1f05a7 | read: results | Mnih et al. (2015), Human-Level Control Through Deep Reinforcement Learning (DQN)
+pe521f13a | read: results | Schulman et al. (2017), Proximal Policy Optimization (PPO)
+p4f10c498 | read: results | Silver et al. (2017), Mastering the Game of Go Without Human Knowledge
+pfe426e5e | read: argument | Sutton (2019), The Bitter Lesson
+pef52ea8e | read: results | DeepSeek-AI (2025), DeepSeek-R1
+pebcee923 | read: theory | Williams (1992), Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning
+p93ff7d09 | read: theory | Skalse et al. (2022), Defining and Characterizing Reward Hacking
+pb02ebf52 | read: results | Lightman et al. (2023), Let’s Verify Step by Step
+p8b118e54 | read: theory | Ng, Harada and Russell (1999), Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping
+pd0daf0ef | read: argument | Silver and Sutton (2025), Welcome to the Era of Experience
+pbe50886b | read: argument | Richard Sutton on why language models are a dead end (Dwarkesh Podcast)
+pdab14696 | read: argument | Ilya Sutskever on the age of research (Dwarkesh Podcast)
+pa7aeebbf | read: argument | LeCun (2022), A Path Towards Autonomous Machine Intelligence
+p337f1d1e | read: results | Ha and Schmidhuber (2018), World Models
+p0bd33a1d | read: argument | Brooks (1991), Intelligence without Representation
+p3e6c8901 | read: story | Stories of Your Life and Others, Ted Chiang
+p802968b7 | read: results | Dao et al. (2022), FlashAttention
+p37d99fcf | read: results | Gu and Dao (2023), Mamba
+pdf6fd8c6 | read: results | Jumper et al. (2021), Highly Accurate Protein Structure Prediction with AlphaFold
+p7630229a | read: results | Schrittwieser et al. (2020), MuZero
+p702011fb | read: results | Hafner et al. (2023), DreamerV3
+p51502686 | read: results | Assran et al. (2023), I-JEPA
+p29db9456 | read: results | Assran et al. (2025), V-JEPA 2
+pc93414a6 | read: results | Maes et al. (2026), LeWorldModel
+p1df5a6f2 | read: results | Zhao et al. (2023), Learning Fine-Grained Bimanual Manipulation (ACT)
+p22db1c46 | read: results | Brohan et al. (2023), RT-2
+pd6496e14 | read: argument | Brooks (2025), Why Today’s Humanoids Won’t Learn Dexterity
+p413ba955 | read: argument | Sergey Levine on general-purpose robots (Dwarkesh Podcast)
+p84b0d604 | read: argument | Vehicles, Valentino Braitenberg
+p4762bbc9 | read: argument | The Heart and the Chip, Daniela Rus and Gregory Mone
+p1b942ec5 | read: story | R.U.R., Karel Čapek
+pb150b70d | none | Done when: an evaluation is submitted to Inspect Evals, a safety replication is published, the capstone is written up, and both fellowship applications are in
+p65de1d32 | project: outside program | Complete a full-time research fellowship
+p8b07ed23 | ideas+research | Explaining AI to people who do not build it
+p7fe91ef7 | project: he writes the text | Submit a workshop paper
+p57c6f6c7 | project: AI writes the code | Release a small AI safety tool and keep it running
+p8634d6e1 | project: he writes the code | Enter one Gray Swan Arena red-teaming competition
+p99ec299e | exam | Exam: The whole field, and your direction
+pd35f30dc | cert | Google Cloud Professional Agentic Architect certification
+pe6849803 | model | Stanford CS336: Language Modeling from Scratch
+pefa1cc6c | read: math book | Reinforcement Learning: An Introduction, Sutton and Barto
+p091463b0 | ideas | Theories of intelligence, compared
+pdd5f158e | system | Run open models fast: vLLM, GPU memory and quantization
+pce3b952e | read: technical book | How to Scale Your Model, Austin et al., Google DeepMind
+p9588d5a6 | system+math | Modern Robotics, courses 1 to 3 (Northwestern)
+p69e87cbe | code | C++ for people who know Python and C
+pdf73830c | project: he writes the code | Plan with a small JEPA world model
+pdad97f73 | project: he writes the code | Fine-tune a robot foundation model
+p06af2895 | read: argument | Vinge (1993), The Coming Technological Singularity
+p269583de | read: argument | Good (1965), Speculations Concerning the First Ultraintelligent Machine
+pc2bc838f | read: argument | Omohundro (2008), The Basic AI Drives
+pd0541748 | read: argument | Bostrom (2012), The Superintelligent Will
+p2f2b477e | read: argument | Soares et al. (2015), Corrigibility
+pb7cb8e85 | read: theory | Turner et al. (2019), Optimal Policies Tend to Seek Power
+pe483c6a5 | read: argument | Demski and Garrabrant (2019), Embedded Agency
+pb240d004 | read: argument | If Anyone Builds It, Everyone Dies, Yudkowsky and Soares
+p2af7d272 | read: argument | Superforecasting, Philip Tetlock and Dan Gardner
+p4bab299a | read: argument | Gödel, Escher, Bach, Douglas Hofstadter
+pc5091a87 | read: argument | The Beginning of Infinity, David Deutsch
+p97b02eda | read: argument | Seeing Like a State, James C. Scott
+p11c6de14 | read: story | The Player of Games, Iain M. Banks
+p1677fd99 | read: argument | Kulveit et al. (2025), Gradual Disempowerment
+pfa7c06a3 | read: history | The Making of the Atomic Bomb, Richard Rhodes
+pbca07870 | read: argument | What Is Intelligence?, Blaise Agüera y Arcas
+pb7d2e478 | read: argument | Mind Design III, Haugeland, Craver and Klein (editors)
+p43c4ef8d | read: argument | A Thousand Brains, Jeff Hawkins
+p342bb76f | read: argument | Being You, Anil Seth
+pe338f92c | read: argument | Superintelligence, Nick Bostrom
+p48adca03 | read: history | Empire of AI, Karen Hao
+p51983678 | read: argument | The Structure of Scientific Revolutions, Thomas Kuhn
+p0ba31397 | read: story | Permutation City, Greg Egan
+pa025bf3a | read: history | Surely You’re Joking, Mr. Feynman!, Richard Feynman
+p6ec12bb4 | read: argument | Chalmers (1995), Facing Up to the Problem of Consciousness
+p85e6dac0 | read: argument | The AI Mirror, Shannon Vallor
+p6a6eaaa4 | read: argument | Reasons and Persons, Derek Parfit
+pe2deab37 | read: history | The Thinking Machine, Stephen Witt
+p51a7a63b | read: argument | The Experience Machine, Andy Clark
+pbe367f01 | read: argument | What Computers Still Can’t Do, Hubert Dreyfus: the 1992 introduction
+p8c8bb90c | read: argument | Thinking in Systems, Donella Meadows
+p637159b1 | read: argument | Hooker (2020), The Hardware Lottery
+pfa47f794 | read: story | Klara and the Sun, Kazuo Ishiguro
+pc59741b3 | read: technical book | Designing Machine Learning Systems, Chip Huyen
+p6dc9a1e2 | read: history | The Soul of a New Machine, Tracy Kidder
+p39a68e96 | read: argument | Thompson (1984), Reflections on Trusting Trust
+pf4d26b9c | read: results | Rajbhandari et al. (2019), ZeRO
+p0bb6d32d | read: results | Kwon et al. (2023), Efficient Memory Management for Large Language Model Serving
+p8a83fec7 | read: results | Chi et al. (2023), Diffusion Policy
+p25a4140e | read: results | Kim et al. (2024), OpenVLA
+p414172e1 | read: results | Black et al. (2024), π0
+pbfe762f9 | read: results | Tobin et al. (2017), Domain Randomization
+p1040f866 | read: results | Terver et al. (2025), What Drives Success in Physical Planning with JEPA World Models?
+p7646edc1 | read: results | Cheung and Zhang (2026), One-Step Prediction Fidelity Is a Poor Proxy for Planning
+p9814c8a0 | read: results | Google DeepMind (2025), Can AI Perceive Physical Danger and Intervene?
+pe6632c81 | read: argument | The New Breed, Kate Darling
+p178c53a3 | read: story | Fast, Cheap & Out of Control (1997 film)
+pbfbe94ef | read: results | Szegedy et al. (2013), Intriguing Properties of Neural Networks
+pf179a9be | read: results | Goodfellow, Shlens and Szegedy (2014), Explaining and Harnessing Adversarial Examples
+p08df9b0b | read: results | Madry et al. (2017), Towards Deep Learning Models Resistant to Adversarial Attacks
+pe7dadb57 | read: results | Carlini et al. (2021), Extracting Training Data from Large Language Models
+p6f68ceb2 | read: results | Zou et al. (2023), Universal and Transferable Adversarial Attacks on Aligned Language Models
+p83b0c5dc | read: results | Greshake et al. (2023), Indirect Prompt Injection
+p85ed5ed6 | read: results | Wei, Haghtalab and Steinhardt (2023), Jailbroken: How Does LLM Safety Training Fail?
+p3cf10c43 | read: results | Carlini et al. (2019), On Evaluating Adversarial Robustness
+p2342f40c | read: results | Anil et al. (2024), Many-shot Jailbreaking
+p83ca7bb0 | none | Done when: a mentored project is finished with a write-up, and one workshop paper is accepted or on arXiv with a mentor as co-author
+p68849ec9 | career | Target employer list and application tracker
+pbeb9871e | career | Apply: roles in your direction
+p9ea49aa8 | ideas | NIST AI Risk Management Framework
+p9529ac8b | ideas | EU AI Act: what it requires and of whom
+p6e41adba | ideas | The economics of AI: who gains, who pays
+p9359d7b3 | cert | Google Cloud Professional Machine Learning Engineer
+p15ed378d | cert | IAPP AI Governance Professional (AIGP)
+pedbe0b96 | read: results | Sevilla et al. (2022), Compute Trends Across Three Eras of Machine Learning
+p4445eef9 | read: argument | Sastry et al. (2024), Computing Power and the Governance of Artificial Intelligence
+p37f7b0e1 | read: argument | Anderljung et al. (2023), Frontier AI Regulation
+p4cdaf96d | read: survey | Reuel et al. (2024), Open Problems in Technical AI Governance
+p0c5ac331 | read: survey | Bengio et al. (2026), International AI Safety Report 2026
+pe1c1351c | read: argument | AI Snake Oil, Narayanan and Kapoor
+p68cd3f61 | read: argument | Brundage et al. (2018), The Malicious Use of Artificial Intelligence: Forecasting, Prevention, and Mitigation
+pdba46327 | read: argument | Bengio et al. (2024), Managing Extreme AI Risks Amid Rapid Progress
+p34d210e6 | read: survey | Hammond et al. (2025), Multi-Agent Risks from Advanced AI
+p0bb3080f | read: history | Chip War, Chris Miller
+pbfd3d07d | read: results | Eloundou et al. (2023), GPTs are GPTs
+pac38ecea | none | Done when: you have an offer for a research engineer role on an AI safety team
